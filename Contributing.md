@@ -2,7 +2,7 @@
 
 Contributions to the Sage Design System are done by utilizing one of the many generators built to ensure that code is introduced in a simple and consistent way. Each generator will create the desired element and wire up all the necessary files to properly document it. 
 
-📝 All generators in the sage design system must be run from `<root directory>/docs`.
+📝 All generators in the Sage Design System must be run from `<root directory>/docs`.
 
 
 ### Tokens
