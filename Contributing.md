@@ -7,7 +7,7 @@ Contributions to the Sage Design System are done by utilizing one of the many ge
 
 ### Tokens
 
-Design tokens are the visual design atoms of the design system — specifically, they are named entities that store visual design attributes. We use them in place of hard-coded values (such as hex values for color or pixel values for spacing) in order to maintain a scalable and consistent visual system for UI development.
+Design tokens are the visual design atoms of the design system—specifically, they are named entities that store visual design attributes. We use them in place of hard-coded values (such as hex values for color or pixel values for spacing) in order to maintain a scalable and consistent visual system for UI development.
 
 **Generate a Token**
 ```
@@ -16,7 +16,7 @@ rails generate sage_token <MY_TOKEN_NAME>
 
 ### Elements
 
-Elements are the basic building blocks of the system. These pieces of UI can be used independently or combined to create more complex items called objects. (Button, Loader, Switch)
+Elements are the basic building blocks. Applied to web interfaces, elements are our HTML tags, such as a form label, an input or a button.
 
 **Generate an Element**
 ```
@@ -25,7 +25,7 @@ rails generate sage_element <MY_ELEMENT_NAME>
 
 ### Objects
 
-Objects are groups of elements bonded together to create more complex stand-alone pieces of UI. These objects take on their own properties and serve as the backbone of the design system. (alert, banner, panel)
+Objects are groups of elements bonded together. These Objects take on their own properties and serve as the backbone of our design system. 
 
 **Generate a Object**
 ```
