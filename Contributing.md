@@ -2,7 +2,7 @@
 
 Contributions to the Sage Design System are done by utilizing one of the many generators built to ensure that code is introduced in a simple and consistent way. Each generator will create the desired element and wire up all the necessary files to properly document it. 
 
-❗ All generators in the sage design system must be run from `<root directory>/docs`.
+📝 All generators in the sage design system must be run from `<root directory>/docs`.
 
 
 ### Tokens
@@ -49,8 +49,6 @@ Pages refer to the pages of the Sage Design System Gem. Before creating a new pa
 ```
 rails generate sage_page <MY_PAGE_NAME>
 ```
-
-*All generators in the sage design system are created in the top-level sage folder.
 
 ### Reviewing
 
