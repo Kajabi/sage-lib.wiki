@@ -20,17 +20,18 @@ Because our design system touches on many aspects of the Kajabi application we n
 		- Should not need to provide all instances, but only those representative of the component's use or that demonstrate you didn't break anything!
 		- Place checkboxes next to verifiable items to help QA track what has been validated.
 
-	  **Samples:**
-    - (BREAKING) Changes to FeatureToggle require a patch in products to adjust the configuration for links (to be included in version bump). However, current usage is under feature flag beta_features so should not affect otherwise. PR #17612 contains fixes to be merged afterwards.
-    - (Medium) Adds LabelGroup and LabelSecondaryButton to assist composition in Labels. Should not have effect on existing labels. Ensure labels look same and function as they have to date:
-    - [ ] Product outline editor (React): publish status dropdowns
-    - [ ] Contact import bulk actions step (React): Tag selections that appear below dropdown
-    - [ ] Settings > Domain (Rails): see Kajabi default is displaying as before
-    - [ ] Offers (Rails): publish status label appears as expected
-    - (Low) Add fullWidth modifier to React Button. Should have no effect on existing Buttons. Confirm that any buttons in the follow appear as expected:
-    - [ ] New Contact import process
-    - [ ] Product outline manager
-	  - (Low) New Transaction Card. No impact as this is a new component.
+      **Samples:**
+
+      > - (BREAKING) Changes to FeatureToggle require a patch in products to adjust the configuration for links (to be included in version bump). However, current usage is under feature flag beta_features so should not affect otherwise. PR #17612 contains fixes to be merged afterwards.
+      > - (Medium) Adds LabelGroup and LabelSecondaryButton to assist composition in Labels. Should not have effect on existing labels. Ensure labels look same and function as they have to date:
+      >   - [ ] Product outline editor (React): publish status dropdowns
+      >   - [ ] Contact import bulk actions step (React): Tag selections that appear below dropdown
+      >   - [ ] Settings > Domain (Rails): see Kajabi default is displaying as before
+      >   - [ ] Offers (Rails): publish status label appears as expected
+      > - (Low) Add fullWidth modifier to React Button. Should have no effect on existing Buttons. Confirm that any buttons in the follow appear as expected:
+      >   - [ ] New Contact import process
+      >   - [ ] Product outline manager
+      > - (Low) New Transaction Card. No impact as this is a new component.
 	  
 1. Author of the PR should have tested the QA steps themselves with the bridge on, even across functional domains, getting assistance as needed.
 1. Ideally get 2 peers approval on PR.
@@ -44,11 +45,9 @@ Your PR should merge into `develop` where it will collect with other folks' PRs 
 
 [**Proposal** to aim to complete such PRs on Wednesdays to help offset QA workload end of week and to provide time to integrate work for CF teams Thu-Fri]
 
-So after you merge to `develop` find the existing Next Version Bump PR (or create one if you're the first since the last one). In it:
+So after you merge to `develop` find the existing Next Version Bump PR (or create one if you're the first since the last one). **Copy and paste your impact and QA testing steps into the description of the PR** and along with a link to your merged PR. For example:
 
-1. Copy and paste your impact and QA testing steps into the description of the PR and along with a link to your merged PR. Example excerpt:
-
-	- [ #295 ](https://github.com/Kajabi/sage-lib/pull/295) (Medium) Adds LabelGroup and LabelSecondaryButton to... 
+> - [ #295 ](https://github.com/Kajabi/sage-lib/pull/295) (Medium) Adds LabelGroup and LabelSecondaryButton to... 
 
 Watch for announcements about processing a version bump so you can be quick to approve your additions on this PR.
 
