@@ -35,7 +35,7 @@ Because our design system touches on many aspects of the Kajabi application we n
 	  
 1. Author of the PR should have tested the QA steps themselves with the bridge on, even across functional domains, getting assistance as needed.
 1. Ideally get 2 peers approval on PR.
-1. Merge into `develop` unless coordinated others as a time-sensitive fix.
+1. Merge into `develop` unless coordinated with others as a time-sensitive fix.
 
 NOTE: If your PR introduces BREAKING changes to `kajabi-products` you should HOLD merging this PR in `sage-lib` until you've drafted and linked to a PR in `kajabi-products` that provides the fixes. (See the BREAKING example above). Later, once the version bump moves forward this fix branch can be added onto the `kajabi-products` version bump branch.
 
@@ -53,7 +53,7 @@ Watch for announcements about processing a version bump so you can be quick to a
 
 ## 3. `kajabi-products` Version Bump PR
 
-When a version bumps in `sage-lib` the `kajabi-products` repo needs to be updated to point to the new versions of the related packages. Instructions for this process are included in the `kajabi-products` README. 
+When a version bumps in `sage-lib` the `kajabi-products` repo needs to be updated to point to the new versions of the related packages. Instructions for this process are included in the `kajabi-products` [README](https://github.com/Kajabi/kajabi-products/blob/master/README.md). 
 
 The PR itself should include the following:
 
