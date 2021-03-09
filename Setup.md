@@ -2,7 +2,7 @@
 ### Get the code
 Clone the repository to create a local version on your system:
 ```
-$ git clone https://github.com/Kajabi/sage.git
+$ git clone https://github.com/Kajabi/sage-lib.git
 ```
 
 ### Install dependencies
