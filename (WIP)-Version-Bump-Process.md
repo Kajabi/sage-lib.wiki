@@ -64,7 +64,7 @@ The PR itself should include the following:
 
 This PR itself should be announced as an FYI to the `#dev` and `#ux-quality` Slack channels and CC to your team's tech lead and QA. Here are some sample messages:
 
-:sage: FYI we have a sage bump drafted here for v[version]. Welcoming any reviews. [link] CC: your tech lead/qa
+> :sage: FYI we have a sage bump drafted here for v[version]. Welcoming any reviews. [link] CC: your tech lead/qa
 
 If the PR CI shows any failed specs check with the appropriate team, and, ideally, add a comment on the PR regarding the relevance of the failing specs for future reference.
 
