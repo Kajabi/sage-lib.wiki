@@ -62,7 +62,7 @@ The PR itself should include the following:
 - the Impact and QA Testing list from that PR so that QA can complete the checklist items.
 - your CF team's QA and Tech lead should be added as reviewers in addition to the `UX Developers` team.
 
-This PR itself should be announced as an FYI to the `#dev` and `#ux-quality` Slack channels and CC to your team's tech lead and QA. Here are some sample messages:
+This PR itself should be announced as an FYI to the `#dev` and `#ux-quality` Slack channels and CC to your team's tech lead and QA. Here is a sample message:
 
 > :sage: FYI we have a sage bump drafted here for v[version]. Welcoming any reviews. [link] CC: your tech lead/qa
 
