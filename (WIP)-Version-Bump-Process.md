@@ -43,7 +43,7 @@ NOTE: If your PR introduces BREAKING changes to `kajabi-products` you should HOL
 
 Your PR should merge into `develop` where it will collect with other folks' PRs to be released together when team desires to bump the versions accordingly.
 
-[**Proposal** to aim to complete such PRs on Wednesdays to help offset QA workload end of week and to provide time to integrate work for CF teams Thu-Fri]
+We generally aim to complete such PRs on Wednesdays to help offset QA workload end of week and to provide time to integrate work for CF teams Thu-Fri.
 
 So after you merge to `develop` find the existing Next Version Bump PR (or create one if you're the first since the last one). **Copy and paste your impact and QA testing steps into the description of the PR** and along with a link to your merged PR. For example:
 
@@ -51,11 +51,13 @@ So after you merge to `develop` find the existing Next Version Bump PR (or creat
 
 Watch for announcements about processing a version bump so you can be quick to approve your additions on this PR.
 
+NOTE: Whenever `develop` is merged to `master` it is wise to rebase it afresh against `master` after the CI processes have completed in order to avoid unnecessary future merge conflicts. Similarly, if any PRs are made directly to `master`, `develop` should be rebased then as well.
+
 ## 3. `kajabi-products` Version Bump PR
 
 When a version bumps in `sage-lib` the `kajabi-products` repo needs to be updated to point to the new versions of the related packages. Instructions for this process are included in the `kajabi-products` [README](https://github.com/Kajabi/kajabi-products/blob/master/README.md). 
 
-The PR itself should include the following:
+The PR in `kajabi-products` itself should include the following:
 
 - the version bump information
 - a link to the `sage-lib` bump PR for reference to the changed code there. 
@@ -67,6 +69,8 @@ This PR itself should be announced as an FYI to the `#dev` and `#ux-quality` Sla
 > :sage: FYI we have a sage bump drafted here for v[version]. Welcoming any reviews. [link] CC: your tech lead/qa
 
 If the PR CI shows any failed specs check with the appropriate team, and, ideally, add a comment on the PR regarding the relevance of the failing specs for future reference.
+
+If any patches are needed before the version bump PR should be completed, such patches in `sage-lib` can be made through PRs directly to the `master` branch in `sage-lib` which will trigger CI to generate new packages and versions. You can then update the existing version bump PR in `kajabi-products` with the latest version numbers to include the patch. Note that `develop` should be rebased against `master` in this situation in order to avoid future unnecessary merge conflicts.
 
 ------
 
