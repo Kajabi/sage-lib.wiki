@@ -1,8 +1,6 @@
 **Getting Started**
 * [Welcome](https://github.com/Kajabi/sage-lib/wiki)
 * [Community of Practice](https://github.com/Kajabi/sage-lib/wiki/A-Community-of-Practice)
-* [Setup](https://github.com/Kajabi/sage-lib/wiki/Setup)
-* [Installation](https://github.com/Kajabi/sage-lib/wiki/Installation)
 * [Contributing](https://github.com/Kajabi/sage-lib/wiki/Contributing)
 * [Git/code workflow](https://github.com/Kajabi/sage-lib/wiki/Working-with-our-codebase)
 * [Local development In Kajabi-Products](https://github.com/Kajabi/sage-lib#local-development-kajabi-products)
