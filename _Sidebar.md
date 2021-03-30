@@ -7,8 +7,6 @@
 * [Updating Sage version and integrating into Kajabi](https://github.com/Kajabi/sage-lib/wiki/Updating-the-Sage-version-and-integrating-into-Kajabi)
 
 **Guidelines**
-* [Voice & Tone](https://github.com/Kajabi/sage-lib/wiki/Voice-&-Tone)
-* [Product language](https://github.com/Kajabi/sage-lib/wiki/Product-language)
 * [Code Conventions](https://github.com/Kajabi/sage-lib/wiki/Code-Conventions)
 * [JS & Test Binding Conventions](https://github.com/Kajabi/sage-lib/wiki/Javascript-&-Test-Binding-Conventions)
 * [Understanding and Maintaining Type Specs](https://github.com/Kajabi/sage-lib/wiki/Understanding-and-Maintaining-Type-Specs)
