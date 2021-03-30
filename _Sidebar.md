@@ -1,6 +1,6 @@
 **Getting Started**
 * [Welcome](https://github.com/Kajabi/sage-lib/wiki)
-* [Introduction](https://github.com/Kajabi/sage-lib/wiki/Introduction)
+* [Community of Practice](https://github.com/Kajabi/sage-lib/wiki/A-Community-of-Practice)
 * [Setup](https://github.com/Kajabi/sage-lib/wiki/Setup)
 * [Installation](https://github.com/Kajabi/sage-lib/wiki/Installation)
 * [Contributing](https://github.com/Kajabi/sage-lib/wiki/Contributing)
