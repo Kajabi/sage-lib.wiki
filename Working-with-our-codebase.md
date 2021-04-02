@@ -1,10 +1,10 @@
 We follow the rules and guidelines established in the [Kajabi Git and GitHub documentation](https://www.notion.so/kajabi/Git-and-GitHub-fbba8a2f4db040ecb4844188039d2865) when working on bugs and feature requests.
 
 In general, the main points are:
-1. `master` is the primary development branch and source of truth.
-2. All work is performed in *new* feature branches off of `master`.
-3. Feature branches should follow [Jira naming conventions](https://support.atlassian.com/jira-cloud-administration/docs/integrate-with-github/#ConnectJiraCloudtoGitHub-dvcscommitExampleofhowcommitinformationappearsinatrueproject) if a Jira issue has been assigned. Otherwise, use the [established naming format](#branch-naming-conventions)
-4. Rebase `master` onto your feature branch as development time extends. This will keep your branch current when it comes time to merge.
+1. `master` is the production branch and source of truth. **Do not merge directly into `master` without confirmation.**
+1. `develop` is the primary development branch for proposed changes. All work is performed in *new* feature branches off of `develop`.
+1. Feature branches should follow [Jira naming conventions](https://support.atlassian.com/jira-cloud-administration/docs/integrate-with-github/#ConnectJiraCloudtoGitHub-dvcscommitExampleofhowcommitinformationappearsinatrueproject) if a Jira issue has been assigned. Otherwise, use the [established naming format](#branch-naming-conventions)
+1. Rebase `develop` onto your feature branch as development time extends or a merge conflict is noted in github. This will keep your branch current when it comes time to merge.
 
 ---
 
