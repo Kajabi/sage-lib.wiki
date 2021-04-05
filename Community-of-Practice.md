@@ -9,8 +9,9 @@ In order to facilitate conversations and collaboration between Designers and Dev
 
 Our overall goal is to have an open platform for collaboration around a stable and relevant design system. Now for a little more background detail.
 
-### How it is built
-The system is first driven by design needs. We've fleshed out as much of the core design aspects as needed as well as built an initial library of common components. These are built with precision and scalability.
+### How it was built
+
+So far, we've fleshed out as much of the core design aspects as needed as well as built an initial library of common components. These are built with precision and scalability.
 
 ### How it is changed
 
@@ -19,6 +20,7 @@ Product designers are encouraged to think openly about the best use of the syste
 UX Developers are encouraged to contribute to Sage. Yet, this must be done with care and the collaboration of both other UX Developers and the Product Designers. No components should be added without the explicit request and/or buy in of the Product Design team, and PRs should ideally be reviewed by 2 or more UX Developers. The code review process to contribute to Sage is as thorough if not more thorough as it is to get code into Kajabi-products main repo. This is because components must fight to be included. By design the system should be streamlined to make the overall feel of the application consistent and easy to use.
 
 ### How it is documented
-Any additions or changes will only be useful if they are in some fashion exposed to those who will use the system through one or more of the documentation platforms. Therefore, any such work should always find a meaningful way to be acknowledged if not evidenced in one of the public-facing aspects of the system. [LINK COMING SOON](#)
+
+Any additions or changes will only be useful if they are in some fashion exposed to those who will use the system through one or more of the documentation platforms. Therefore, any such work should always find a meaningful way to be acknowledged if not evidenced in one of the public-facing aspects of the system.
 
 The power of the system is only as strong as our teams ability to consume it, so in-depth documentation is essential.

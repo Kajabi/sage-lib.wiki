@@ -14,10 +14,6 @@ _Note:_ Data attribute values are optional and used to pass additional data or a
 ---------
 
 
-
-
-
-
 #### Example Usage
 ```html
 <a href="#" class="sage-btn" data-js-datepicker data-test-datepicker>
