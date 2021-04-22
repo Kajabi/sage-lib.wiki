@@ -23,8 +23,11 @@
 * React conventions (WIP)
 -->
 
+**Processes and Reference**
 
-**Guidelines**
+* [Color Spaces/Profiles](https://github.com/Kajabi/sage-lib/wiki/Color-Spaces-Profiles)
+* [Updating Icons](https://github.com/Kajabi/sage-lib/wiki/Updating-Icons)
+* [Version Bumping Process](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process)
 * [Voice & Tone](https://github.com/Kajabi/sage/wiki/Voice-&-Tone)
 * [Product language](https://github.com/Kajabi/sage/wiki/Product-language)
 * [Code Conventions](https://github.com/Kajabi/sage/wiki/Code-Conventions)
@@ -34,12 +37,6 @@
 * [Browser support](https://github.com/Kajabi/sage/wiki/Browser-support)
 * [Sharing In-progress Work](https://github.com/Kajabi/sage/wiki/Sharing-in-progress-work)
 * [Deprecation](https://github.com/Kajabi/sage/wiki/Deprecation)
-
-**Processes and Reference**
-
-* [Color Spaces/Profiles](https://github.com/Kajabi/sage-lib/wiki/Color-Spaces-Profiles)
-* [Updating Icons](https://github.com/Kajabi/sage-lib/wiki/Updating-Icons)
-* [Version Bumping Process](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process)
 
 
 <!-- OLDER/DEPRECATED: 
