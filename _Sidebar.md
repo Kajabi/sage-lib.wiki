@@ -32,7 +32,6 @@
 * [Product language](https://github.com/Kajabi/sage/wiki/Product-language)
 * [Code Conventions](https://github.com/Kajabi/sage/wiki/Code-Conventions)
 * [JS & Test Binding Conventions](https://github.com/Kajabi/sage/wiki/Javascript-&-Test-Binding-Conventions)
-* [Understanding and Maintaining Type Specs](https://github.com/Kajabi/sage/wiki/Understanding-and-Maintaining-Type-Specs)
 * [Using z-index](https://github.com/Kajabi/sage/wiki/Z-index-Scale)
 * [Browser support](https://github.com/Kajabi/sage/wiki/Browser-support)
 * [Sharing In-progress Work](https://github.com/Kajabi/sage/wiki/Sharing-in-progress-work)
