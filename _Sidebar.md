@@ -30,7 +30,6 @@
 * [Code Conventions](https://github.com/Kajabi/sage/wiki/Code-Conventions)
 * [JS & Test Binding Conventions](https://github.com/Kajabi/sage/wiki/Javascript-&-Test-Binding-Conventions)
 * [Understanding and Maintaining Type Specs](https://github.com/Kajabi/sage/wiki/Understanding-and-Maintaining-Type-Specs)
-* [Updating Icons](https://github.com/Kajabi/sage/wiki/Updating-Icons)
 * [Using z-index](https://github.com/Kajabi/sage/wiki/Z-index-Scale)
 * [Accessibility](https://github.com/Kajabi/sage/wiki/Accessibility)
 * [Browser support](https://github.com/Kajabi/sage/wiki/Browser-support)
