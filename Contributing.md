@@ -102,3 +102,41 @@ Now that your PR has received approval from one or more team members, nice work!
   - `git branch -d abc-1234_some_feature_description`
   - `git push --delete origin abc-1234_some_feature_description` 
 If you receive the error `unable to delete 'branch-name': remote ref does not exist`, GitHub's delete-merged-branch bot has done this for you automatically.)
+
+
+
+## Your Feature/Fix PR
+
+1. Describe change geared towards UXD reviewers
+1. Provide any viewing instructions for the change in `sage-lib` (docs or Storybook)
+1. Provide ranking of impact in `kajabi-products` and testing steps geared towards QA:
+	- Describe if/how instances should be impacted imagining your QA as the audience.
+	- Rankings include:
+		- Breaking: includes breaking change that needs patch
+		- High: affects many features or is a substantive change to functionality. Extra care should be taken.
+		- Medium: moderate changes or used moderately
+		- Low: little to no expected impact in `kajabi-products`: new component or new features on a component that do not touch on defaults.
+	- Provide specific places to check that represent known variations of the component. 
+		- If no impact is expected still list a few examples that can verify this when practical
+		- Consider instances outside your domain as well. 
+		- Should not need to provide all instances, but only those representative of the component's use or that demonstrate you didn't break anything!
+		- Place checkboxes next to verifiable items to help QA track what has been validated.
+
+      **Samples:**
+
+      > - (BREAKING) Changes to FeatureToggle require a patch in `kajabi-products` to adjust the configuration for links (to be included in version bump). However, current usage is under feature flag beta_features so should not affect otherwise. PR #17612 contains fixes to be merged afterwards.
+      > - (Medium) Adds LabelGroup and LabelSecondaryButton to assist composition in Labels. Should not have effect on existing labels. Ensure labels look same and function as they have to date:
+      >   - [ ] Product outline editor (React): publish status dropdowns
+      >   - [ ] Contact import bulk actions step (React): Tag selections that appear below dropdown
+      >   - [ ] Settings > Domain (Rails): see Kajabi default is displaying as before
+      >   - [ ] Offers (Rails): publish status label appears as expected
+      > - (Low) Add fullWidth modifier to React Button. Should have no effect on existing Buttons. Confirm that any buttons in the follow appear as expected:
+      >   - [ ] New Contact import process
+      >   - [ ] Product outline manager
+      > - (Low) New Transaction Card. No impact as this is a new component.
+	  
+1. Author of the PR should have tested the QA steps themselves with the bridge on, even across functional domains, getting assistance as needed.
+1. Ideally get 2 peers approval on PR.
+1. Merge into `develop` unless coordinated with others as a time-sensitive fix.
+
+NOTE: If your PR introduces BREAKING changes to `kajabi-products` you should HOLD merging this PR in `sage-lib` until you've drafted and linked to a PR in `kajabi-products` that provides the fixes. (See the BREAKING example above). Later, once the version bump moves forward this fix branch can be added onto the `kajabi-products` version bump branch.
