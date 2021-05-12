@@ -55,6 +55,8 @@ Prior to merging, ensure the `develop` and `master` branches in the `sage-lib` r
 
 * Once QA from all teams have approved the PR, the PR can be merged
 
+_Note:_ If any patches are needed before the version bump PR should be completed, such patches in `sage-lib` can be made through PRs directly to the `master` branch in `sage-lib` which will trigger CI to generate new packages and versions. You can then update the existing version bump PR in `kajabi-products` with the latest version numbers to include the patch. Note that `develop` should be rebased against `master` in this situation in order to avoid future unnecessary merge conflicts.
+
 ## 7. Merge Version Bump PR
 
 1. Merge the PR
