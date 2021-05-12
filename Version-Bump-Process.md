@@ -1,6 +1,6 @@
 # Version Bump Process
 
-Sage, Kajabi's design system, touches on many aspects of the Kajabi application. We need to be intentional in how we work. This means that all of our changes, large and small, should be validated when the system is applied to the app. This page outlines the process for completing each aspect of that validation process.
+Sage, Kajabi's design system, touches on many aspects of the Kajabi application. We need to be intentional in how we work so this means that all of our changes, large and small, should be validated when the system is applied to the app. This page outlines the process for completing each aspect of that validation process.
 
 ## 1. Last call for Bump PR's
 
