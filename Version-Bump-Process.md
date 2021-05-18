@@ -13,9 +13,9 @@ Every Tuesday, in the Slack `#ux-dev` channel, two messages will broadcast autom
 1. Move the PR out of Draft and into Review. [See this link for how to convert PR to "Ready for review"](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/changing-the-stage-of-a-pull-request#marking-a-pull-request-as-ready-for-review).
 2. At least one approval is needed to approve this PR.
 
-## 3. Update `develop` branch
+## 3. Update local `develop` branch
 
-Prior to merging, ensure the `develop` and `master` branches in the `sage-lib` repo are up-to-date. Run the following steps:
+Prior to merging, ensure the `develop` and `master` branches in your local `sage-lib` repo are up-to-date. Run the following steps:
 
 1. `git checkout master`
 2. `git pull`
@@ -38,7 +38,7 @@ Prior to merging, ensure the `develop` and `master` branches in the `sage-lib` r
 
 1. Destroy the bridge to `kajabi-products` within `sage-lib`
    - [Instructions to destroying the bridge](https://github.com/Kajabi/sage-lib#destroying-the-kajabi-products-bridge)
-2. Create a branch in `kajabi-products` for the version update
+2. Create a branch in `kajabi-products` for the version update, [example of a recent branch/PR](https://github.com/Kajabi/kajabi-products/pull/18999/files)
 3. Update the versions and refresh the lock files
 
     1. Open `Gemfile` and locate `gem "sage_rails"`. Update `sage@` to match the version for "sage" [in `sage-lib` packages](https://github.com/orgs/Kajabi/packages?repo_name=sage-lib)
