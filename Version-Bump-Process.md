@@ -10,7 +10,7 @@ Every Tuesday, in the Slack `#ux-dev` channel, two messages will broadcast autom
 
 ## 2. Get Version Bump PR Approved
 
-1. Move the PR out of Draft and into Review. [See this link for how to convert PR to "Ready for review"](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/changing-the-stage-of-a-pull-request#marking-a-pull-request-as-ready-for-review).
+1. First thing Wednesday, move the PR out of Draft and into Review. [See this link for how to convert PR to "Ready for review"](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/changing-the-stage-of-a-pull-request#marking-a-pull-request-as-ready-for-review).
 2. At least one approval is needed to approve this PR.
 
 ## 3. Update local `develop` branch
