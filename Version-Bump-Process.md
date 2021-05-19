@@ -15,7 +15,7 @@ Every Tuesday, in the Slack `#ux-dev` channel, two messages will broadcast autom
 
 ## 3. Update local `develop` branch
 
-Prior to merging, ensure the `develop` and `master` branches in your local `sage-lib` repo are up-to-date. Run the following steps:
+Prior to merging, ensure the `develop` and `master` branches in `sage-lib` are up-to-date. Run the following steps:
 
 1. `git checkout master`
 2. `git pull`
