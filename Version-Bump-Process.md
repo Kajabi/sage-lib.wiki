@@ -46,7 +46,7 @@ Prior to merging, ensure the `develop` and `master` branches in `sage-lib` are u
     3. Run `yarn refresh`. This will result in five files changed: `Gemfile`, `package.json`, `yarn.lock`, `Gemfile.lock`, and `Gemfile_next.lock`
 
 4. Commit and push changes in order to open the `kajabi-products` version bump PR. The PR should follow [this template](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#templates)
-5. Remove the GitHub ticket numbers from the `kajabi-products` PR to avoid GitHub linking to the wrong issues
+5. Remove the PR numbers from the `kajabi-products` PR details to avoid GitHub linking to the wrong issues
 
 ## 6. QA Approval
 
@@ -82,4 +82,4 @@ This PR bumps Sage to:
 
 #### Impact
 
-_(... steps copied from `sage-lib` next version bump PR)_
+_(... steps copied from `sage-lib` next version bump PR with PR numbers removed)_
