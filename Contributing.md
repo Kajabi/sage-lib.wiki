@@ -138,5 +138,6 @@ If you receive the error `unable to delete 'branch-name': remote ref does not ex
 1. Author of the PR should have tested the QA steps themselves with the bridge on, even across functional domains, getting assistance as needed.
 1. Ideally get 2 peers approval on PR.
 1. Merge into `develop` unless coordinated with others as a time-sensitive fix.
+1. Copy and paste your QA testing steps from #3 above into the active "Next version bump" PR alongside any other similar items in that PR's description. (These are carried over into `kajabi-products` by whomever runs the version bump process so that affected code is appropriately validated by QA). If no "Next version bump" PR exists yet from the last version bump please create one using past/closed ones as an example.
 
 NOTE: If your PR introduces BREAKING changes to `kajabi-products` you should HOLD merging this PR in `sage-lib` until you've drafted and linked to a PR in `kajabi-products` that provides the fixes. (See the BREAKING example above). Later, once the version bump moves forward this fix branch can be added onto the `kajabi-products` version bump branch.
