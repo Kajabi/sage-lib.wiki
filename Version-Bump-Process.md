@@ -64,6 +64,14 @@ _Note:_ If any patches are needed before the version bump PR should be completed
 2. Notify the `#dev` and `#ux-quality` channels with the great news
 3. 🎉
 
+## 8. Sage release cleanup
+_These items are low-priority and can be performed at any time following step 4 above_
+
+### Update the release version on Github
+Create a new release by clicking the "Draft a new release" link on the [Github Releases page](https://github.com/Kajabi/sage-lib/releases). For the tag version, type the version number, which will autocomplete in the format `@kajabi/sage@[version]`. Add `v[version]` as the release title, and link to the version bump PR in the release description.
+
+### Update the release version in Slack
+
 ------
 
 ## Templates
