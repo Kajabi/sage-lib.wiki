@@ -24,8 +24,6 @@ Users must be able to use (operate) the application. For example, if a user can 
 ### Ways we achieve an operable application
 
 - We ensure all interactions are available to a keyboard user
-- We ensure click targets are large enough for touch users
-- We ensure an enter key can activate all elements that can be clicked with a mouse
 - We ensure all users have enough time to interact with the interface
 - We ensure all visual elements are safe for users with seizures or other physical reactions
 - We ensure that the user can orient themself within the interface
