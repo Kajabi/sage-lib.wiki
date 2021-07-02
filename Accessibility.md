@@ -4,7 +4,7 @@
 
 Our goal is to ensure that **everyone** can use our applications. To achieve this goal, we must strive for a usable and accessible experience in our applications.
 
-Our goal with Sage is to meet the [WCAG 2.1, Level AA](https://www.w3.org/WAI/standards-guidelines/wcag/glance/) standard whenever possible. Per the [WCAG's own notes on conformance](https://www.w3.org/TR/UNDERSTANDING-WCAG20/conformance.html#uc-conformance-requirements-head), it's generally not possible to satisfy all AAA requirements across an entire site; therefore, our _minimum_ expectation is WCAG 2.1, Level AA.
+Our goal with Sage is to, at minimum, meet the [WCAG 2.1, Level AA](https://www.w3.org/WAI/standards-guidelines/wcag/glance/) standards. Per the [WCAG's notes on conformance](https://www.w3.org/TR/UNDERSTANDING-WCAG20/conformance.html#uc-conformance-requirements-head), it's generally not possible to satisfy all AAA requirements across an entire site.
 
 # Accessibility Guiding Principles
 
