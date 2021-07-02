@@ -4,7 +4,7 @@
 
 Our goal is to ensure that **everyone** can use our applications. To achieve this goal, we must strive for a usable and accessible experience in our applications.
 
-Our goal with Sage is to meet the [WCAG 2.1, Level AA](https://www.w3.org/WAI/standards-guidelines/wcag/glance/) standard whenever possible. Per the [WCAG's own notes on conformance](https://www.w3.org/TR/UNDERSTANDING-WCAG20/conformance.html#uc-conformance-requirements-head), it's generally not possible to satisfy all AAA requirements across an entire site, therefore our _minimum_ expectation is WCAG 2.1, Level AA.
+Our goal with Sage is to meet the [WCAG 2.1, Level AA](https://www.w3.org/WAI/standards-guidelines/wcag/glance/) standard whenever possible. Per the [WCAG's own notes on conformance](https://www.w3.org/TR/UNDERSTANDING-WCAG20/conformance.html#uc-conformance-requirements-head), it's generally not possible to satisfy all AAA requirements across an entire site; therefore, our _minimum_ expectation is WCAG 2.1, Level AA.
 
 # Accessibility Guiding Principles
 
@@ -14,8 +14,8 @@ Components are presented in a way that users can perceive (sight, hearing, touch
 
 ### Ways we achieve a perceivable application
 
-- We provide focus states for all interactable elements
-- We provide appropriate alt descriptions for images
+- We make it easy for users to differentiate content, including separating foreground and background 
+- We provide appropriate text descriptions for non-text content
 
 ## ✨ We create Operable experiences
 
@@ -23,8 +23,13 @@ Users must be able to use (operate) the application. For example, if a user can 
 
 ### Ways we achieve an operable application
 
+- We ensure all interactions are available to a keyboard user
 - We ensure click targets are large enough for touch users
 - We ensure an enter key can activate all elements that can be clicked with a mouse
+- We ensure all users have enough time to interact with the interface
+- We ensure all visual elements are safe for users with seizures or other physical reactions
+- We ensure that the user can orient themself within the interface
+
 
 ## ✨ We create Understandable experiences
 
@@ -34,6 +39,8 @@ Users must be able to understand the interface. For example, the application's r
 
 - We ensure that language is simple and concise
 - We ensure that functionality is consistent and intuitive
+- We create experiences that operate in predictable ways
+- We help users avoid and correct mistakes
 
 ## ✨ We create Robust experiences
 
@@ -56,7 +63,7 @@ Content is usable by a wide variety of user agents, including assistive technolo
 
 ### Describe Images
 
-Without exception, images should **always** include an `alt` attribute in the markup/code. For purely decorative images, a blank (`alt=""`) value is valid, but in all other cases the `alt` text should succinctly describe an image's contents, or more importantly, its meaning. When in doubt, follow this general guideline:
+Without exception, images should **always** include an `alt` attribute in the markup/code. For purely decorative images, a blank (`alt=""`) value is valid, but in all other cases, the `alt` text should succinctly describe an image's contents, or more importantly, its meaning. When in doubt, follow this general guideline:
 > If the content that the image conveys is presented within text in the surrounding context of the image, then an empty alt attribute may suffice.
 
 _Note that an empty `alt` attribute is completely different from not including an `alt` attribute. An empty `alt` attribute signifies that the image is not meaningful when relating to the content, but leaving out the attribute completely could result in a screenreader listing the image file's `src` instead. This is extremely likely to cause confusion._
@@ -65,13 +72,13 @@ For a solid overview on writing `alt` text, [refer to the WebAIM guide](https://
 
 ### Plan For The Keyboard
 
-Functionality should be accessible through mouse and keyboard. Design focus states to help users navigate and understand where they are. **Designs should never actively hide focus states.**  When visitors use the keyboard to navigate, your product should include highly visible `focus` and `active` states.
+Functionality should be accessible through mouse and keyboard. Design focus states to help users navigate and understand where they are. **Designs should never actively hide focus states.**  When visitors use the keyboard to navigate, your product should include obvious `focus` and `active` states.
 
 ### Use Semantic HTML
 
 A good base level of accessibility isn't difficult with some advanced planning.
 
-Structure conveys meaning: HTML elements communicate to the browser the type of content they contain, and how the browser should render or treat that content. Instead of reaching for a `div` when creating a list of items or a clickable element, make use of an unordered list and a `button` element, respectively. This not only helps with semantics but also [can take advantage of baked-in functionality](https://www.smashingmagazine.com/2019/02/buttons-interfaces/).
+Structure conveys meaning: HTML elements communicate to the browser the type of content they contain and how they should render or treat that content. Instead of reaching for a `div` when creating a list of items or a clickable element, use an unordered list and a `button` element, respectively. This not only helps with semantics but also [can take advantage of baked-in functionality](https://www.smashingmagazine.com/2019/02/buttons-interfaces/).
 
 #### Do I need `aria-xxx`?
 
@@ -81,7 +88,7 @@ With properly semantic HTML, adding `aria-` attributes to your code may not even
 
 #### Headings
 
-With heading elements (`h1` through `h6`), maintain a consistent hierarchy to indicate the importance of the item in the document. Skipping heading levels should be avoided at all costs — keep the hierarchy intact, and use CSS to style differences in visual font size.
+With heading elements (`h1` through `h6`), maintain a consistent hierarchy to indicate the item's importance in the document. Skipping heading levels should be avoided at all costs — keep the hierarchy intact, and use CSS to style differences in visual font size.
 
 ### Validating
 
