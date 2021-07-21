@@ -28,19 +28,19 @@ Prior to merging, ensure the `develop` and `master` branches in `sage-lib` are u
 
 1. Merge the branch into `master`
     - **Do not** delete the branch when prompted
-2. [View the pipeline to determine all Jobs are passed](https://app.circleci.com/pipelines/github/Kajabi/sage-lib)
+2. [View the pipeline to determine all Jobs are passed](https://app.circleci.com/pipelines/github/Kajabi/sage-lib) 
     - This process can take approx. 5-10 minutes to complete
     - Ensure that the "release" Job is green before continuing to the next step
-    - If any Jobs fail, reach out to the `#ux-dev` channel for assistance
+    - If any Jobs fail, reach out to the `#ux-dev` channel for assistance, if needed
 3. If Jobs "lint-test-build" and "release" are successful, move on to the next step in `kajabi-products`
 
 ## 5. Update `kajabi-products`
 
 1. Destroy the bridge to `kajabi-products` within `sage-lib`
-   - [Instructions to destroying the bridge](https://github.com/Kajabi/sage-lib#destroying-the-kajabi-products-bridge)
-2. Create a branch in `kajabi-products` for the version update, [example of a recent branch/PR](https://github.com/Kajabi/kajabi-products/pull/18999/files)
+   - `yarn bridge:kajabi-products:destroy`
+2. Create a branch in `kajabi-products` for the version update, [example of a recent branch/PR](https://github.com/Kajabi/kajabi-products/pull/19946)
+   - Find the current version release in the [tags page of the repo](https://github.com/Kajabi/sage-lib/tags)
 3. Update the versions and refresh the lock files
-
     1. Open `Gemfile` and locate `gem "sage_rails"`. Update `sage@` to match the version for "sage" [in `sage-lib` packages](https://github.com/orgs/Kajabi/packages?repo_name=sage-lib)
     2. Open `package.json` and locate `@kajabi/sage-packs` and `@kajabi/sage-react`.  Update each to match the version in [in `sage-lib` packages](https://github.com/orgs/Kajabi/packages?repo_name=sage-lib)
     3. Run `yarn refresh`. This will result in five files changed: `Gemfile`, `package.json`, `yarn.lock`, `Gemfile.lock`, and `Gemfile_next.lock`
