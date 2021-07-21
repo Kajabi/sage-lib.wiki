@@ -41,7 +41,7 @@ Prior to merging, ensure the `develop` and `master` branches in `sage-lib` are u
 2. Create a branch in `kajabi-products` for the version update, [example of a recent branch/PR](https://github.com/Kajabi/kajabi-products/pull/19946)
    - Find the current version release in the [tags page of the repo](https://github.com/Kajabi/sage-lib/tags)
 3. Update the versions and refresh the lock files
-    1. Open `Gemfile` and locate `gem "sage_rails"`. Update `sage@` to match the version for "sage" [in `sage-lib` packages](https://github.com/orgs/Kajabi/packages?repo_name=sage-lib)
+    1. Open `Gemfile` and locate `gem "sage_rails"`. Update `sage@` to match the version for "@kajabi/sage@" in the [tags page](https://github.com/Kajabi/sage-lib/tags)
     2. Open `package.json` and locate `@kajabi/sage-packs` and `@kajabi/sage-react`.  Update each to match the version in [in `sage-lib` packages](https://github.com/orgs/Kajabi/packages?repo_name=sage-lib)
     3. Run `yarn refresh`. This will result in five files changed: `Gemfile`, `package.json`, `yarn.lock`, `Gemfile.lock`, and `Gemfile_next.lock`
 
