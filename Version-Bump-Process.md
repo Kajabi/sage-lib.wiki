@@ -45,7 +45,12 @@ Prior to merging, ensure the `develop` and `master` branches in `sage-lib` are u
         - Update `sage@` to match the version for `@kajabi/sage@` in the [tags page](https://github.com/Kajabi/sage-lib/tags)
     2. Open `package.json` and locate `@kajabi/sage-packs` and `@kajabi/sage-react`.
         - Update each to match the version in `@kajabi/sage-packs` and `@kajabi/sage-react@` in the [tags page](https://github.com/Kajabi/sage-lib/tags)
-    3. Run `yarn refresh`. This will result in five files changed: `Gemfile`, `package.json`, `yarn.lock`, `Gemfile.lock`, and `Gemfile_next.lock`
+    3. Run `yarn refresh`. This will result in five files changed: 
+       - `Gemfile`
+       - `Gemfile.lock`
+       - `Gemfile_next.lock`
+       - `package.json`
+       - `yarn.lock`
 
 4. Commit and push changes in order to open the `kajabi-products` version bump PR. The PR should follow [this template](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#templates)
 5. Remove the PR numbers from the `kajabi-products` PR details to avoid GitHub linking to the wrong issues
