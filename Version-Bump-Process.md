@@ -1,6 +1,6 @@
 # Version Bump Process
 
-Sage, Kajabi's design system, touches on many aspects of the Kajabi application. We need to be intentional in how we work so this means that all of our changes, large and small, should be validated when the system is applied to the app. This page outlines the process for completing each aspect of that validation process.
+Sage, Kajabi's design system, touches on many aspects of the Kajabi application. We need to be intentional in how we work so this means that all of our changes, large and small, should be validated when the system is applied to the app. Rather than merge our PR's directly into the main branch (`master`), we merge all work into `develop` first, then, on a regular basis and in a controlled process (see steps below), we merge `develop` into the main branch. This kicks off the Version Bump process. Follow the steps in this document to bump the `sage-lib` packages in `kajabi-products`.
 
 ## 1. Last call for Bump PR's
 
@@ -72,12 +72,14 @@ _Note:_ If any patches are needed before the version bump PR should be completed
 3. 🎉
 
 ## 8. Sage release cleanup
-_These items are low-priority and can be performed at any time following step 4 above_
-
 ### Update the release version on Github
-Create a new release by clicking the "Draft a new release" link on the [Github Releases page](https://github.com/Kajabi/sage-lib/releases). For the tag version, type the version number, which will autocomplete in the format `@kajabi/sage@[version]`. Add `v[version]` as the release title, and link to the version bump PR in the release description.
+1. Create a new release by clicking the "Draft a new release" link on the [Github Releases page](https://github.com/Kajabi/sage-lib/releases).
+2. For the tag version, type the version number as `v[version]`
+3. In the "Release title" field, type `v[version]` as the release title
+4. In the "Describe this release" textarea, link to the version bump PR
+5. Click "Publish release"
 
-### Update the release version in Slack
+### Update the release version in `#uxd` Slack channel for the topic
 
 ------
 
