@@ -32,7 +32,7 @@ Prior to merging, ensure the `develop` and `master` branches in `sage-lib` are u
     - This process can take approx. 5-10 minutes to complete
     - Ensure that the "release" Job is green before continuing to the next step
     - If any Jobs fail, reach out to the `#ux-dev` channel for assistance, if needed
-3. If Jobs "lint-test-build" and "release" are successful, move on to the next step in `kajabi-products`
+3. Once the Jobs are successful, follow the [steps in #3](3-ensure-master-and-develop-branches-are-up-to-date) one more time
 
 ## 5. Update `kajabi-products`
 
