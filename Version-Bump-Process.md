@@ -13,7 +13,7 @@ Every Tuesday, in the Slack `#ux-dev` channel, two messages will broadcast autom
 1. First thing Wednesday, move the PR out of Draft and into Review. [See this link for how to convert PR to "Ready for review"](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/changing-the-stage-of-a-pull-request#marking-a-pull-request-as-ready-for-review).
 2. At least one other approval is needed to approve this PR.
 
-## 3. Update local `develop` branch
+## 3. Ensure `master` and `develop` branches are up-to-date
 
 Prior to merging, ensure the `develop` and `master` branches in `sage-lib` are up-to-date. Run the following steps:
 
