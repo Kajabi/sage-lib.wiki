@@ -1,6 +1,6 @@
 # Version Bump Process
 
-Sage, Kajabi's design system, touches on many aspects of the Kajabi application. Rather than merge our PR's directly into the main branch (`master`), we merge all work into `develop` first, then, regularly and in a controlled process (see steps below), we merge `develop` into the main branch. This merge kicks off the Version Bump process. Follow the steps in this document to bump the `sage-lib` packages into `kajabi-products`.
+Sage, Kajabi's design system, touches on many aspects of the Kajabi application. Rather than merge our PR's directly into the main branch (`main`), we merge all work into `develop` first, then, regularly and in a controlled process (see steps below), we merge `develop` into `main`. This merge kicks off the Version Bump process. Follow the steps in this document to bump the `sage-lib` packages into `kajabi-products`.
 
 ## 1. Last call for Bump PR's
 
@@ -13,24 +13,23 @@ Every Wednesday, all new PR's for Sage are to be included in the following weeks
 1. First thing Wednesday, move the PR out of Draft and into Review. [See this link for how to convert PR to "Ready for review"](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/changing-the-stage-of-a-pull-request#marking-a-pull-request-as-ready-for-review).
 2. At least one other approval is needed to approve this PR.
 
-## 3. Ensure `master` and `develop` branches are up-to-date
+## 3. Ensure `main` and `develop` branches are up-to-date
 
-Before merging, ensure the `develop` and `master` branches in `sage-lib` are up-to-date. Run the following steps:
+Before merging, ensure the `develop` and `main` branches in `sage-lib` are up-to-date. Run the following steps:
 
-1. `git checkout master`
+1. `git checkout main`
 2. `git pull`
 3. `git checkout develop`
 4. `git pull`
-5. `git rebase master`
+5. `git rebase main`
 6. `git push -f`
 
-## 4. Merge `develop` into `master`
+## 4. Merge `develop` into `main`
 
-1. Merge the branch into `master`
+1. Merge the branch into `main`
     - **Do not** delete the branch when prompted
-2. [View the pipeline to determine all Jobs are passed](https://app.circleci.com/pipelines/github/Kajabi/sage-lib) 
+2. [View Actions to determine all workflows are successful](https://github.com/Kajabi/sage-lib/actions) 
     - This process can take approx. 5-10 minutes to complete
-    - Ensure that the "release" Job is green before continuing to the next step
     - If any Jobs fail, reach out to the `#ux-dev` channel for assistance, if needed
 3. Once the Jobs are successful, follow the [steps in #3](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#3-ensure-master-and-develop-branches-are-up-to-date) one more time
 
@@ -67,11 +66,11 @@ Before merging, ensure the `develop` and `master` branches in `sage-lib` are up-
 
 If any patches are needed to `sage-lib` after the `develop` branch PR is merged, follow these steps.
 
-1. Create a PR directly to the `master` branch
-2. Once approved, merge PR to `master`
-3. CI will trigger new packages and versions
+1. Create a PR directly to the `main` branch
+2. Once approved, merge PR to `main`
+3. GitHub Actions will trigger new packages and versions
 4. Update the `kajabi-products` Version Bump PR with the latest version numbers by following the steps starting in [Step 5](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process/_edit#5-update-kajabi-products), number 2
-5. Rebase `develop` against `master` following [steps in #3](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#3-ensure-master-and-develop-branches-are-up-to-date)
+5. Rebase `develop` against `main` following [steps in #3](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#3-ensure-main-and-develop-branches-are-up-to-date)
 
 ## 7. Merge `kajabi-products` Version Bump PR
 
