@@ -88,6 +88,13 @@ If any patches are needed to `sage-lib` after the `develop` branch PR is merged,
 
 ### Update the release version in `#uxd` Slack channel for the topic
 
+
+### Close and update milestones in Github
+1. In either the [Github Issues](https://github.com/Kajabi/sage-lib/issues) or Pull Requests view of the repo, click on "Milestones" near the top of the page
+2. Find the title of the milestone that you've just released (this should appear in the [semantic versioning format](https://semver.org/) `vX.Y.Z`, and match the released version number)
+3. Click "Close", located underneath the completion % meter to close the milestone
+4. If the next (upcoming) milestone is not displayed in the list, create a new milestone using the same numbering format `vX.Y.Z`. In most cases, the only change will be to the minor version/second digit (`Y`), which is incremented by `1`. The other two version numbers will remain the same as the previous version.
+
 ------
 
 ## Templates
