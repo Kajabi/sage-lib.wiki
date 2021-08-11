@@ -79,18 +79,18 @@ If any patches are needed to `sage-lib` after the `develop` branch PR is merged,
 3. 🎉
 
 ## 8. Sage release cleanup
-### Update the release version on Github
+### 1. Update the release version on Github
 1. Create a new release by clicking the "Draft a new release" link on the [Github Releases page](https://github.com/Kajabi/sage-lib/releases).
 2. For the tag version, type the version number as `v[version]`
 3. In the "Release title" field, type `v[version]` as the release title
 4. In the "Describe this release" textarea, link to the version bump PR
 5. Click "Publish release"
 
-### Update the release version in `#uxd` Slack channel for the topic
+### 2. Update the release version in `#uxd` Slack channel for the topic
 
 
-### Close and update milestones in Github
-1. In either the [Github Issues](https://github.com/Kajabi/sage-lib/issues) or Pull Requests view of the repo, click on "Milestones" near the top of the page
+### 3. Close and update milestones in GitHub
+1. In either the [GitHub Issues](https://github.com/Kajabi/sage-lib/issues) or Pull Requests view of the repo, click on "Milestones" near the top of the page
 2. Find the title of the milestone that you've just released (this should appear in the [semantic versioning format](https://semver.org/) `vX.Y.Z`, and match the released version number)
 3. Click "Close", located underneath the completion % meter to close the milestone
 4. If the next (upcoming) milestone is not displayed in the list, create a new milestone using the same numbering format `vX.Y.Z`. In most cases, the only change will be to the minor version/second digit (`Y`), which is incremented by `1`. The other two version numbers will remain the same as the previous version.
