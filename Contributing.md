@@ -1,10 +1,10 @@
 ## Creating
 
-To add new code or components, see the README files within `docs/` folder and withinin each Package of the code base.
+To add new code or components, see the README files within `docs/` folder and within each Package of the codebase.
 
 ## Coding conventions
 
-See the links under Guielines in the Sidebar for coding conventions for HTMl, CSS, and JavaScript within our system.
+See the links under Guidelines in the Sidebar for coding conventions for HTML, CSS, and JavaScript within our system.
 
 
 ## Git structure
@@ -15,8 +15,8 @@ We follow the rules and guidelines established in the [Kajabi Git and GitHub doc
 
 In general, the main points are:
 
-1. `master` contains the currently public and deployed version of our code; `develop` is generally where we base any new work. This allows us to batch together a set of code to later publish and deploy as a solitary merge to `master`. Read more [here](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process).
-1. Generally, work is performed in *new* feature branches off of `develop` and set up to merge into `develop`. Exceptions such as urgent bugfixes and documentation-only updates may be based off of and merged into `master`.
+1. `main` contains the currently public and deployed version of our code; `develop` is generally where we base any new work. This allows us to batch together a set of code to later publish and deploy as a solitary merge to `main`. Read more [here](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process).
+1. Generally, work is performed in *new* feature branches off of `develop` and set up to merge into `develop`. Exceptions are items like urgent bug fixes.
 1. Feature branches should follow [Jira naming conventions](https://support.atlassian.com/jira-cloud-administration/docs/integrate-with-github/#ConnectJiraCloudtoGitHub-dvcscommitExampleofhowcommitinformationappearsinatrueproject) if a Jira issue has been assigned. Otherwise, use the [established naming format](#branch-naming-conventions)
 1. Rebase against your based branch (typically `develop`) as development time extends. This will keep your branch current when it comes time to merge.
 
@@ -53,10 +53,10 @@ Standard Kajabi branch names follow the pattern `abc-1234_some_feature_descripti
 
 #### General guidelines
 
-- Keep Pull Requests small. Large PRs, while sometimes unavoidable, are more difficult and time consuming to review than smaller PRs. Whenever possible, try to avoid PRs longer than 300 lines. This makes reviewing easier, less time consuming, and more enjoyable for everyone.
+- Keep Pull Requests small. Large PRs, while sometimes unavoidable, is more difficult and time-consuming to review than smaller PRs. Whenever possible, try to avoid PRs longer than 300 lines. This makes reviewing easier, less time-consuming, and more enjoyable for everyone.
 - Aim to open new PRs soon after your first commit. This helps ensure that other developers are not duplicating work in a different branch and brings visibility to potential blockers.
 
-The following flows should be used for all new work. Doing so prevents other features from being mingled with your own in the `develop` branch — it creates a timeline/history on `develop` and eventually on `master` that is easier to digest when tracking a feature's commits.
+The following flows should be used for all new work. Doing so prevents other features from being mingled with your own in the `develop` branch — it creates a timeline/history on `develop` and eventually on `main` that is easier to digest when tracking a feature's commits.
 
 #### Create a pull request
 
