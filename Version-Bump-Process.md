@@ -31,7 +31,7 @@ Before merging, ensure the `develop` and `main` branches in `sage-lib` are up-to
 2. [View Actions to determine all workflows are successful](https://github.com/Kajabi/sage-lib/actions) 
     - This process can take approx. 5-10 minutes to complete
     - If any Jobs fail, reach out to the `#ux-dev` channel for assistance, if needed
-3. Once the Jobs are successful, follow the [steps in #3](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#3-ensure-master-and-develop-branches-are-up-to-date) one more time
+3. Once the Jobs are successful, follow the [steps in #3](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#3-ensure-main-and-develop-branches-are-up-to-date) one more time
 
 ## 5. Update `kajabi-products`
 

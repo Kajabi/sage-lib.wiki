@@ -4,9 +4,9 @@ NOTE: Our current practice around feature PRs and bumping Sage versions are [doc
 
 ## Deploying and Updating Sage Package Versions
 
-All it takes to generate new versions of any of the packages in `sage-lib` is to merge a PR onto `master`. Our CI process takes over from there to deploy the changes to the public documentation sites and generate new package versions based on the conventional commits involved in the changed work.
+All it takes to generate new versions of any of the packages in `sage-lib` is to merge a PR onto `main`. Our CI process takes over from there to deploy the changes to the public documentation sites and generate new package versions based on the conventional commits involved in the changed work.
 
-After a merge onto master, it just takes a few minutes for the CI to complete. You can monitor the progress
+After a merge onto `main`, it just takes a few minutes for the CI to complete. You can monitor the progress
 
 ## Integrate with Kajabi
 
