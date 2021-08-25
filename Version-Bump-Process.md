@@ -56,9 +56,9 @@ Before merging, ensure the `develop` and `main` branches in `sage-lib` are up-to
 
 ## 6. QA Approval
 
-* Announce the PR as an FYI to the `#dev` and `#ux-quality` Slack channels. CC to your team's tech lead and QA. Here is a sample message:
+* Announce the PR as an FYI to the `#dev` and `#ux-quality` Slack channels. Here is a sample message:
 
-> :sage: FYI we have a Sage bump drafted here for v[version]. Welcoming any reviews. [link] CC: your tech lead/qa
+> :sage: FYI we have a Sage bump drafted here for v[version]. Welcoming any reviews. [link]
 
 * Once QA from all teams have approved the PR, the PR can be merged
 
