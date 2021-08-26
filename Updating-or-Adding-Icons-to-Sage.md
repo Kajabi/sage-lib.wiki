@@ -5,7 +5,7 @@
 2. Place the icon files in the `app/packages/sage-assets/lib/fonts/sage` folder, overriding existing files.
 * Identify new `<glyph>` additions in `./packages/sage-assets/lib/fonts/sage/Sage.svg`
 3. Locate the `demo.html` file in the zip folder. This will list the unicode values
-4. Add corresponding icon alias and unicode pairings in `./packages/sage-assets/lib/stylesheets/tokens/_icon.scss` matching the existing enrties.
+4. Add corresponding icon alias and unicode pairings in `./packages/sage-assets/lib/stylesheets/tokens/_icon.scss` matching the existing entries.
 
 ## Rails
 5. Add these same new icon aliases in `./docs/lib/sage_rails/app/sage_components/sage_tokens.rb`. 
