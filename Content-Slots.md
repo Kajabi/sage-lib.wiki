@@ -1,7 +1,7 @@
 The following situations could warrant a "content slot" approach:
 
-- a space in a component that could include body copy, particularly the possibility of multiple paragraphs, etc. An example of this could be a body area or caption area for a Media Tile component.
-- a space that a particular child component but may benefit from other possible children. An example of this could be a "Popover" showing beside a heading in that the particular configuration of the popover may need to be quite flexible, or another element might be desired in the spot such as a Label or a Button.
+- a space in a component that could include body copy, particularly the possibility of multiple paragraphs, etc. An example of this is the a "body" area or caption area for a Media Tile component.
+- a space that a particular child component but may benefit from other possible children. An example of this could be where a "Popover" is shown beside a heading. Here, the particular configuration of the popover may need to be quite flexible, or another element might be desired in some other situations such as a Label or a Button.
 - an area where a variable set of content may appear. Examples include a button group, toolbar, or grid row.
 
 In these cases it may be preferable to allow for either a property to contain the content or an actual `content_for` slot. Here are the steps and files affected including patterns that can be used in such cases.
