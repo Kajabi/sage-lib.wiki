@@ -74,13 +74,17 @@ Now the Rails component can use this feature as follows:
 ```erb
 <!-- passing the content to the property directly -->
 <%= sage_component SageFoo, {
-  body: "<p>Some cool content goes <a href="#here">here</a></p>"
+  body: %(
+    <p>Some cool content goes</p>
+    <a href="//example.com">Learn more...</a>
+  ),
 } %>
 
 <!-- using content_for -->
 <%= sage_component SageFoo, {} do %>
   <%= content_for :sage_foo_body do %>
-    <p>Some cool content goes <a href="#here">here</a></p>
+    <p>Some cool content goes</p>
+    <a href="//example.com">Learn more...</a>
   <% end %>
 <% end %>
 ```
@@ -90,6 +94,10 @@ And in React it can be used as follows:
 ```jsx
 <Foo
   body={(
+    <>
+      <p>Some cool content goes</p>
+      <a href="//example.com">Learn more...</a>
+    </>
   )}
 />
 ```
