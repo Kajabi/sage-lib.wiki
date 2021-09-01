@@ -68,3 +68,28 @@ In these cases it may be preferable to allow for either a property to contain th
      // other prop types
    };
    ```
+
+Now the Rails component can use this feature as follows:
+
+```erb
+<!-- passing the content to the property directly -->
+<%= sage_component SageFoo, {
+  body: "<p>Some cool content goes <a href="#here">here</a></p>"
+} %>
+
+<!-- using content_for -->
+<%= sage_component SageFoo, {} do %>
+  <%= content_for :sage_foo_body do %>
+    <p>Some cool content goes <a href="#here">here</a></p>
+  <% end %>
+<% end %>
+```
+
+And in React it can be used as follows:
+
+```jsx
+<Foo
+  body={(
+  )}
+/>
+```
