@@ -1,4 +1,4 @@
-Reverts do need to happen on occasion, and no blame or guilt should result from having to revert a merge. We learn and move on.
+Reverts do need to happen on occasion, and no blame or guilt should result from having to revert a merge. We learn as a team and move on.
 
 ## Reverting PRs in Sage
 
