@@ -7,7 +7,7 @@ For issues that are uncovered during the QE phase of the version bump, the cours
 
 If the issue is a breaking change, determine the scale of its impact
 
-- If the issue is small enough/manageable in scale to be corrected by a quick patch, follow the version bump patch process to create a new PR in `kajabi-products` that will merge into the version bump's branch (not `main`)
+- If the issue is small enough/manageable in scale to be corrected by a quick patch, follow the Sage [version bump patch process](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#patches-to-sage-lib) to create a new PR in `kajabi-products` that will merge into the version bump's branch (not `main`)
 - If the issue cannot be rectified through a patch or is otherwise unreasonable to accommodate within the version bump timeframe, a revert may be necessary. Follow the steps for the [revert process](https://github.com/Kajabi/sage-lib/wiki/Revert-process)
 
 ## Cosmetic issues
