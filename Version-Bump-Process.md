@@ -64,7 +64,7 @@ Before merging, ensure the `develop` and `main` branches in `sage-lib` are up-to
 
 ### Patches to `sage-lib`
 
-First, refer to the steps in the [decision tree](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree) to determine whether a patch or revert is needed to continue.
+🛑 First, refer to the steps in the [decision tree](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree) to determine whether a patch or revert is needed to continue.
 
 If any patches are needed to `sage-lib` after the `develop` branch PR is merged, follow the steps below.
 
