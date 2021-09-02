@@ -16,8 +16,7 @@ Reverts do need to happen occasionally, and no blame or guilt should result from
 
 
 ## Sage version bump
-Now that the change has been reverted in `develop`, a new Sage version update is now necessary to merge the revert PR (and any other recent changes) from `develop` into `main`.
-
-1. If a new "Next version bump" PR already exists, navigate to the version bump PR, or
-2. If a new "Next version bump" PR has yet to be created, navigate to the "Pull requests" tab in GitHub, and click the "New pull request" button, making sure the base branch is set to `main`. Fill out the description using the [version bump template](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#kajabi-products-version-bump-pr-template)
-3. Follow the remaining steps in the [version bump process](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process) documentation. Depending on the urgency of the revert, you may be able to skip directly to Step 2.
+1. Now that the change has been reverted in `develop`, a new Sage version update is now necessary to merge the revert PR (and any other recent changes) from `develop` into `main`.
+   1. If a new "Next version bump" PR already exists, navigate to the version bump PR, or
+   2. If a new "Next version bump" PR has yet to be created, navigate to the "Pull requests" tab in GitHub, and click the "New pull request" button, making sure the base branch is set to `main`. Fill out the description using the [version bump template](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#kajabi-products-version-bump-pr-template)
+2. Follow the remaining steps in the [version bump process](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process) documentation. Depending on the urgency of the revert, you may be able to skip directly to Step 2.
