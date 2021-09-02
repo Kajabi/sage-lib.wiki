@@ -64,8 +64,6 @@ Before merging, ensure the `develop` and `main` branches in `sage-lib` are up-to
 
 ### Patches to `sage-lib`
 
-🛑 First, refer to the steps in the [decision tree](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree) to determine whether a patch or revert is needed to continue.
-
 If any patches are needed to `sage-lib` after the `develop` branch PR is merged, follow the steps below.
 
 1. Create a PR directly to the `main` branch
@@ -73,6 +71,10 @@ If any patches are needed to `sage-lib` after the `develop` branch PR is merged,
 3. GitHub Actions will trigger new packages and versions
 4. Update the `kajabi-products` Version Bump PR with the latest version numbers by following the steps starting in [Step 5](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process/_edit#5-update-kajabi-products), number 2
 5. Rebase `develop` against `main` following [steps in #3](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#3-ensure-main-and-develop-branches-are-up-to-date)
+
+### Patches to the `kajabi-products` Version Bump PR
+
+🛑 Refer to the steps in the [decision tree](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree) to determine whether a patch or revert is needed to continue.
 
 ## 7. Merge `kajabi-products` Version Bump PR
 
