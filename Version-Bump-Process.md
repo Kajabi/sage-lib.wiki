@@ -73,8 +73,7 @@ If any patches are needed to `sage-lib` after the `develop` branch PR is merged,
 5. Rebase `develop` against `main` following [steps in #3](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#3-ensure-main-and-develop-branches-are-up-to-date)
 
 ### Patches to the `kajabi-products` Version Bump PR
-
-🛑 Refer to the steps in the [decision tree](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree) to determine whether a patch or revert is needed to continue.
+Issues may be uncovered while QE is testing the `kajabi-products` version bump. This is perfectly normal; the app has many moving parts. The next steps will be to determine the importance, size, and scale of the issue. Refer to the [decision tree](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree) and determine whether a patch or revert is needed to continue.
 
 ## 7. Merge `kajabi-products` Version Bump PR
 
