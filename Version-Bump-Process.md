@@ -64,7 +64,9 @@ Before merging, ensure the `develop` and `main` branches in `sage-lib` are up-to
 
 ### Patches to `sage-lib`
 
-If any patches are needed to `sage-lib` after the `develop` branch PR is merged, follow these steps.
+If any patches are needed to `sage-lib` after the `develop` branch PR is merged, follow the steps below.
+
+:warning: If a patch cannot guarantee coverage or is not otherwise feasible, a revert may be needed. Refer to the steps in the [revert process documentation](https://github.com/Kajabi/sage-lib/wiki/Revert-process) to proceed.
 
 1. Create a PR directly to the `main` branch
 2. Once approved, merge PR to `main`
