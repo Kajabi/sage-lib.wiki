@@ -45,6 +45,6 @@ Take these factors into account before making a final decision on whether to del
 ## Version bump revert process
 
 1. Notify the UXD group and QE in slack that a revert will be necessary
-2. Determine a timeline for a follow-up version bump, and notify both UXD and QE to be prepared. This will likely be the next day, barring a holiday or weekend
+2. [Determine a timeline for a follow-up version bump](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree#version-bump-delays), and notify both UXD and QE to be prepared. This may be the next day, [making sure all related factors have been weighed](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree#delay-considerations).
 3. If there are no objections from either group within a reasonable amount of time (30-45 min), close the `kajabi-products` version bump PR
 4. Follow the steps in the `sage-lib` [revert process to revert the branch in Sage and start a new version bump](https://github.com/Kajabi/sage-lib/wiki/Revert-process)
