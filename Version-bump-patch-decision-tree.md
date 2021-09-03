@@ -16,7 +16,7 @@ If the issue is a breaking change, we'll need to determine the scale of its impa
 
 ### Cosmetic issues
 
-For cosmetic issues, check with the QE assigned to the domain on the level of impact. Even though the issue can be corrected with a patch, it may be favorable to wait until the version bump PR has merged before creating a patch. Holding off on a patch will require fewer passes for the QE team, as adding a patch to the version bump may need QE to re-test the entire PR. 
+For cosmetic issues, check with the QE assigned to the domain on the level of impact. Even if the issue can be corrected with a patch, it may be favorable to wait until the version bump PR has merged before creating a patch. Holding off on a patch will require fewer passes for the QE team, as adding a patch to the version bump may need QE to re-test the entire PR. 
 
 If a cosmetic patch affects functionality indirectly or otherwise, we follow the process for [breaking changes and functional problems](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree#breaking-changes-and-functional-problems).
 
@@ -25,11 +25,11 @@ If a cosmetic patch affects functionality indirectly or otherwise, we follow the
 Ultimately, the decision to delay a version bump falls upon the version bump assignee. If you have any doubts on whether to delay, feel free to reach out to the UXD leads and/or the UXD group at large for advice. Notify the QE team as soon as possible when a delay will occur, and when they might expect the next or revised version bump for review.
 
 ### Delay considerations
-These and other factors should be taken into account before making a final decision on delaying a version bump:
+Take these factors into account before making a final decision on whether to delay a version bump:
 
 - While we value our metrics in tracking version bumps timing, the numbers for on-time delivery are **not a primary concern**. We should always err on the side of safety and stability rather than trying to get a version bump "out the door".
-- Blocking work in `kajabi-products`. If this is the case, clarify with any affected cross-functional teams on how delays may impact their work, and if a delay is acceptable.
-- Upcoming weekends and holidays. As a general rule, we avoid deploying any new or updated code before a weekend or holiday. Doing so helps to minimize regressions from occurring outside of regular work hours. We recommend **at least one full day of buffer time** between a version bump and a weekend or holiday.
+- Blocking work in `kajabi-products`. If this is the case, clarify with any affected cross-functional teams on how their work may be impacted, and if a delay is acceptable.
+- Upcoming weekends and holidays. Generally, we avoid deploying any new or updated code before a weekend or holiday. Doing so helps to minimize regressions from occurring outside of regular work hours. We recommend **at least one full day of buffer time** between a version bump and a weekend or holiday. This may result in a delayed version bump being pushed until the following week.
 
 
 ## Version bump patch process
