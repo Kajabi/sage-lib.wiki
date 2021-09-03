@@ -1,22 +1,36 @@
-For issues that are uncovered during the QE phase of the version bump, the course of action we take next will vary depending on the nature, size and scale of the issue:
+## Factors influencing a version bump 
 
-1. Breaking changes or regressions present in functionality of the app. Examples might include rendering errors, tests failing, or an impaired, unreachable or negatively impacted user experience
-2. Issues that are cosmetic in nature but still functional. For example: misaligned content, missing borders, or incorrect font colors
+For issues that are uncovered during the QE phase of the version bump, the next course of action can vary depending on the nature, size and scale of the issue. These issues generally fall into two categories:
 
-## Breaking changes and functional problems
+- [Breaking changes or regressions present in functionality of the app](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree#breaking-changes-and-functional-problems). Examples might include rendering errors, failing tests, or an impaired, unreachable or negatively impacted user experience
+- [Issues that are purely cosmetic in nature](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree#cosmetic-issues), where functionality is not impacted. For example: misaligned content, missing borders, or incorrect font colors
 
-If the issue is a breaking change, determine the scale of its impact
+⚠️ If either of these types of issues is significant enough to consider delaying the version bump for any reason, [consult the section below on version bump delays](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree#version-bump-delays) before beginning any patch or revert process. Reach out to the UXD leads for any assistance on next steps.
+
+### Breaking changes and functional problems
+
+If the issue is a breaking change, we'll need to determine the scale of its impact:
 
 - If the issue is small enough/manageable in scale to be corrected by a quick patch, follow the Sage [version bump patch process](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#patches-to-sage-lib) to create a new PR in `kajabi-products` that will merge into the version bump's branch (not `main`)
-- If the issue cannot be rectified through a patch or is otherwise unreasonable to accommodate within the version bump timeframe, a revert may be necessary. Follow the steps for the [revert process](https://github.com/Kajabi/sage-lib/wiki/Revert-process)
+- If the issue cannot be rectified through a patch or is otherwise unreasonable to accommodate within the version bump timeframe, a revert may be necessary. [Consult the section below on version bump delays](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree#version-bump-delays), then follow the steps for the [revert process](https://github.com/Kajabi/sage-lib/wiki/Revert-process)
 
-## Cosmetic issues
+### Cosmetic issues
 
-For cosmetic issues, check with the QE assigned to the domain on the level of impact. Even though the issue can be corrected with a patch, it may be favorable to wait until the version bump has merged before creating a patch. Holding off on a patch will require fewer passes for the QE team, as adding a patch to the version bump may need QE to re-test the entire PR. 
+For cosmetic issues, check with the QE assigned to the domain on the level of impact. Even though the issue can be corrected with a patch, it may be favorable to wait until the version bump PR has merged before creating a patch. Holding off on a patch will require fewer passes for the QE team, as adding a patch to the version bump may need QE to re-test the entire PR. 
 
-If a cosmetic patch affects functionality indirectly or otherwise, we fall back to the process for breaking changes and functional problems.
+If a cosmetic patch affects functionality indirectly or otherwise, we follow the process for [breaking changes and functional problems](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree#breaking-changes-and-functional-problems).
 
----
+
+## Version bump delays
+Ultimately, the decision to delay a version bump falls upon the version bump assignee. If you have any doubts on whether to delay, feel free to reach out to the UXD leads and/or the UXD group at large for advice. Notify the QE team as soon as possible when a delay will occur, and when they might expect the next or revised version bump for review.
+
+### Delay considerations
+These and other factors should be taken into account before making a final decision on delaying a version bump:
+
+- While we value our metrics in tracking version bumps timing, the numbers for on-time delivery are **not a primary concern**. We should always err on the side of safety and stability rather than trying to get a version bump "out the door".
+- Blocking work in `kajabi-products`. If this is the case, clarify with any affected cross-functional teams on how delays may impact their work, and if a delay is acceptable.
+- Upcoming weekends and holidays. As a general rule, we avoid deploying any new or updated code before a weekend or holiday. Doing so helps to minimize regressions from occurring outside of regular work hours. We recommend **at least one full day of buffer time** between a version bump and a weekend or holiday.
+
 
 ## Version bump patch process
 
