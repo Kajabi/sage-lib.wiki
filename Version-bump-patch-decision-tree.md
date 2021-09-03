@@ -11,8 +11,8 @@ For issues that are uncovered during the QE phase of the version bump, the next 
 
 If the issue is a breaking change, we'll need to determine the scale of its impact:
 
-- If the issue is small enough/manageable in scale to be corrected by a quick patch, follow the Sage [version bump patch process](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#patches-to-sage-lib) to create a new PR in `kajabi-products` that will merge into the version bump's branch (not `main`)
-- If the issue cannot be rectified through a patch or is otherwise unreasonable to accommodate within the version bump timeframe, a revert may be necessary. [Consult the section below on version bump delays](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree#version-bump-delays), then follow the steps for the [revert process](https://github.com/Kajabi/sage-lib/wiki/Revert-process)
+- If the issue is small enough/manageable in scale to be corrected by a quick patch, follow the Sage [version bump patch process](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree#version-bump-patch-process) to create a new PR in `kajabi-products` that will merge into the version bump's branch (not `main`)
+- If the issue cannot be rectified through a patch or is otherwise unreasonable to accommodate within the version bump timeframe, a revert may be necessary. [Consult the section below on version bump delays](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree#version-bump-delays), then follow the steps for the [version bump revert process](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree#version-bump-revert-process)
 
 ### Cosmetic issues
 
@@ -47,4 +47,4 @@ Take these factors into account before making a final decision on whether to del
 1. Notify the UXD group and QE in slack that a revert will be necessary
 2. Determine a timeline for a follow-up version bump, and notify both UXD and QE to be prepared. This will likely be the next day, barring a holiday or weekend
 3. If there are no objections from either group within a reasonable amount of time (30-45 min), close the `kajabi-products` version bump PR
-4. Follow the steps in the `sage-lib` revert process to revert the branch in Sage and start a new version bump
+4. Follow the steps in the `sage-lib` [revert process to revert the branch in Sage and start a new version bump](https://github.com/Kajabi/sage-lib/wiki/Revert-process)
