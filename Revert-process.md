@@ -1,5 +1,7 @@
 Reverts do need to happen occasionally, and no blame or guilt should result from revert to a merge. We learn as a team and move on.
 
+[Read the guidelines on version bump delays](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree#version-bump-delays) before proceeding.
+
 ## Reverting PRs in Sage
 
 1. Assuming recommended processes have been followed, this Pull Request (PR) will be linked from the most recent `sage-lib` version bump PR. If this is not the case, in the `sage-lib` GitHub repo, navigate to "Pull Requests" and locate the originating PR to revert in the list of "Closed" PRs.
