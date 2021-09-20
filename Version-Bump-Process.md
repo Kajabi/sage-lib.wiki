@@ -4,9 +4,9 @@ Sage, Kajabi's design system, touches on many aspects of the Kajabi application.
 
 ## 1. Last call for Bump PR's
 
-Every Tuesday, in the Slack `#ux-dev` channel, two messages will automatically broadcast as a reminder to submit PR's for this week's Sage Version Bump.
+Every Tuesday and Friday, in the Slack `#ux-dev` channel, two messages will automatically broadcast as a reminder to submit PR's for this week's Sage Version Bump.
 
-Every Wednesday, all new PR's for Sage are to be included in the following weeks' version bump
+Every Monday and Wednesday, all new PR's for Sage are to be included in the following weeks' version bump
 
 ## 2. Move to "Ready for review" and get PR approved
 
