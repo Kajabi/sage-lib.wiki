@@ -1,5 +1,4 @@
 **Welcome**
-* [Community of Practice](https://github.com/Kajabi/sage-lib/wiki/Community-of-Practice)
 * [Contributing](https://github.com/Kajabi/sage-lib/wiki/Contributing)
 * [CI and Deployment](https://github.com/Kajabi/sage-lib/wiki/CI-Deployment)
 
@@ -10,6 +9,7 @@
 * [Updating Icons](https://github.com/Kajabi/sage-lib/wiki/Updating-or-Adding-Icons-to-Sage)
 
 <!-- OLDER/DEPRECATED: 
+* [Community of Practice](https://github.com/Kajabi/sage-lib/wiki/Community-of-Practice)
 * [Binding Attributes](https://github.com/Kajabi/sage-lib/wiki/Binding-Attributes)
 * [Accessibility](https://github.com/Kajabi/sage-lib/wiki/Accessibility)
 * [Deprecation](https://github.com/Kajabi/sage/wiki/Deprecation)
