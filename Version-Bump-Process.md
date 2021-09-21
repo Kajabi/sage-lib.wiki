@@ -24,7 +24,7 @@ Every Tuesday and Friday, in the Slack `#ux-dev` channel, two messages will auto
 
 📄 _Note: Once the the PR is set to "Ready for review", all new PR's for Sage are to be included in the following weeks' version bump_
 
-## 3. Ensure `main` and `develop` branches are up-to-date
+## 3. Ensure branches are up-to-date
 
 ⚠️ **Before merging**, ensure the `develop` and `main` branches in `sage-lib` are up-to-date. Run the following steps:
 
@@ -32,7 +32,7 @@ Every Tuesday and Friday, in the Slack `#ux-dev` channel, two messages will auto
 2. Fix any rebase issues from step 1
 3. Run `git push -f` on the `develop` branch
 
-## 4. Merge `develop` into `main`
+## 4. Merge into `main`
 
 1. Merge the branch into `main`
     - **Do not** delete the branch when prompted
@@ -41,8 +41,7 @@ Every Tuesday and Friday, in the Slack `#ux-dev` channel, two messages will auto
     - If any Jobs fail, reach out to the `#ux-dev` channel for assistance, if needed
 3. Once the Jobs are successful, **follow the [steps in #3](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#3-ensure-main-and-develop-branches-are-up-to-date) one more time**
 
-## 5. Update `kajabi-products`
-
+## 5. Kajabi Products PR
 1. Create a branch in `kajabi-products` for the version update, [example of a recent branch/PR](https://github.com/Kajabi/kajabi-products/pull/19946)
    - Find the current version release in the [tags page of the repo](https://github.com/Kajabi/sage-lib/tags)
 2. Update the versions and refresh the lock files
@@ -78,7 +77,7 @@ If any patches are needed to `sage-lib` after the `develop` branch PR is merged,
 4. Update the `kajabi-products` Version Bump PR with the latest version numbers by following the steps starting in [Step 5](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process/_edit#5-update-kajabi-products), number 2
 5. Rebase `develop` against `main` following [steps in #3](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#3-ensure-main-and-develop-branches-are-up-to-date)
 
-### Patches to the `kajabi-products` Version Bump PR
+### Merge Version Bump PR
 Issues may be uncovered while QE is testing the `kajabi-products` version bump. This is perfectly normal; the app has many moving parts. The next steps will be to determine the importance, size, and scale of the issue. Refer to the [decision tree](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree) and determine whether a patch or revert is needed to continue.
 
 ## 7. Merge `kajabi-products` Version Bump PR
