@@ -5,22 +5,20 @@ The following steps outline the process in which to update `kajabi-products` wit
 * _Coming soon - Doc: Creating the PR used in the `sage-lib` Version Bump_
 
 ## Table of Contents
-1. [Last call for Bump PR's
-](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#1-last-call-for-bump-prs)
-2. [Move to "Ready for review" and get PR approved](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#2-move-to-ready-for-review-and-get-pr-approved)
-3. [Ensure `main` and `develop` branches are up-to-date](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#3-ensure-main-and-develop-branches-are-up-to-date)
-4. [Merge `develop` into `main`](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#4-merge-develop-into-main)
-5. [Update `kajabi-products`](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#4-merge-develop-into-main)
+1. [Automatic: Last call for Bump PR's](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#1-last-call-for-bump-prs)
+2. [PR Approval](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#2-move-to-ready-for-review-and-get-pr-approved)
+3. [Ensure branches are up-to-date](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#3-ensure-main-and-develop-branches-are-up-to-date)
+4. [Merge into `main`](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#4-merge-develop-into-main)
+5. [Kajabi Products PR](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#4-merge-develop-into-main)
 6. [QA Approval](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#6-qa-approval)
-7. [Merge `kajabi-products` Version Bump PR](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#7-merge-kajabi-products-version-bump-pr)
+7. [Merge Version Bump PR](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#7-merge-kajabi-products-version-bump-pr)
 8. [Post release tasks](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#8-post-release-tasks)
 
-## 1. Last call for Bump PR's
+## 1. Automatic: Last call for Bump PR's
 
 Every Tuesday and Friday, in the Slack `#ux-dev` channel, two messages will automatically broadcast as a reminder to submit PR's for the next version bump.
 
-## 2. Move to "Ready for review" and get PR approved
-
+## 2. PR Approval
 1. On the day of the bump, move the PR out of Draft and [into Ready to review](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/changing-the-stage-of-a-pull-request#marking-a-pull-request-as-ready-for-review).
 2. At least one other approval is needed to approve this PR.
 
