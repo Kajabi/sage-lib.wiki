@@ -5,7 +5,15 @@ The following steps outline the process in which to update `kajabi-products` wit
 * _Coming soon - Doc: Creating the PR used in the `sage-lib` Version Bump_
 
 ## Table of Contents
-_coming soon_
+1. [Last call for Bump PR's
+](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#1-last-call-for-bump-prs)
+2. [Move to "Ready for review" and get PR approved](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#2-move-to-ready-for-review-and-get-pr-approved)
+3. [Ensure `main` and `develop` branches are up-to-date](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#3-ensure-main-and-develop-branches-are-up-to-date)
+4. [Merge `develop` into `main`](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#4-merge-develop-into-main)
+5. [Update `kajabi-products`](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#4-merge-develop-into-main)
+6. [QA Approval](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#6-qa-approval)
+7. [Merge `kajabi-products` Version Bump PR](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#7-merge-kajabi-products-version-bump-pr)
+8. [Post release tasks](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#8-post-release-tasks)
 
 ## 1. Last call for Bump PR's
 
