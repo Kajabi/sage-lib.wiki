@@ -5,13 +5,13 @@ The following steps outline the process in which to update `kajabi-products` wit
 * _Coming soon - Doc: Creating the PR used in the `sage-lib` Version Bump_
 
 ## Table of Contents
-1. [Automatic: Last call for Bump PR's](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#1-last-call-for-bump-prs)
-2. [PR Approval](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#2-move-to-ready-for-review-and-get-pr-approved)
-3. [Ensure branches are up-to-date](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#3-ensure-main-and-develop-branches-are-up-to-date)
-4. [Merge into `main`](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#4-merge-develop-into-main)
-5. [Kajabi Products PR](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#4-merge-develop-into-main)
+1. [Automatic: Last call for Bump PR's](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#1-automatic-last-call-for-bump-prs)
+2. [PR Approval](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#2-pr-approval)
+3. [Ensure branches are up-to-date](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#3-ensure-branches-are-up-to-date)
+4. [Merge into `main`](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#4-merge-into-main)
+5. [Kajabi Products PR](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#5-kajabi-products-pr)
 6. [QA Approval](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#6-qa-approval)
-7. [Merge Version Bump PR](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#7-merge-kajabi-products-version-bump-pr)
+7. [Merge Version Bump PR](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#7-merge-version-bump-pr)
 8. [Post release tasks](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#8-post-release-tasks)
 
 ## 1. Automatic: Last call for Bump PR's
