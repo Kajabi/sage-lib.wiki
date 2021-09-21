@@ -1,14 +1,17 @@
-**Getting Started**
 * [Introduction](https://github.com/Kajabi/sage-lib/wiki)
 * [Community of Practice](https://github.com/Kajabi/sage-lib/wiki/Community-of-Practice)
+
+**Popular Articles**
+* [Version Bump Process](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process)
+* [Version Bump Patch - Decision Tree](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree)
 * [Contributing](https://github.com/Kajabi/sage-lib/wiki/Contributing)
 * [CI and Deployment](https://github.com/Kajabi/sage-lib/wiki/CI-Deployment)
 
 **Conventions**
-
 * [Accessibility](https://github.com/Kajabi/sage-lib/wiki/Accessibility)
 * [Binding Attributes](https://github.com/Kajabi/sage-lib/wiki/Binding-Attributes)
 * [Type Specs](https://github.com/Kajabi/sage-lib/wiki/Type-Specs)
+
 
 <!-- TBD under this section
 * HTML Semantics guidelines (WIP)
@@ -27,7 +30,6 @@
 
 * [Color Spaces/Profiles](https://github.com/Kajabi/sage-lib/wiki/Color-Spaces-Profiles)
 * [Updating Icons](https://github.com/Kajabi/sage-lib/wiki/Updating-Icons)
-* [Version Bumping Process](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process)
 * [Voice & Tone](https://github.com/Kajabi/sage/wiki/Voice-&-Tone)
 * [Product language](https://github.com/Kajabi/sage/wiki/Product-language)
 * [Code Conventions](https://github.com/Kajabi/sage/wiki/Code-Conventions)
