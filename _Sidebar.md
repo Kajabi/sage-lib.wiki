@@ -2,8 +2,6 @@
 * [Community of Practice](https://github.com/Kajabi/sage-lib/wiki/Community-of-Practice)
 
 **Popular Articles**
-* [Version Bump Process](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process)
-* [Version Bump Patch - Decision Tree](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree)
 * [Contributing](https://github.com/Kajabi/sage-lib/wiki/Contributing)
 * [CI and Deployment](https://github.com/Kajabi/sage-lib/wiki/CI-Deployment)
 
@@ -14,8 +12,8 @@
 
 
 <!-- TBD under this section
-* HTML Semantics guidelines (WIP)
-* BEM naming convention (WIP)
+* [Version Bump Process](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process)
+* [Version Bump Patch - Decision Tree](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree)
 * Style Consumables versus component code (WIP)
 * System Tokens (WIP)
 * Sass Variables and Custom Properties (WIP)
