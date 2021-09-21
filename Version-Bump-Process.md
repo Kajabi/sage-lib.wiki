@@ -2,7 +2,7 @@
 
 The following steps outline the process in which to update `kajabi-products` with any changes from this repo, `sage-lib`.
 
-* _Coming soon - Doc: Creating the PR used in the `sage-lib` Version Bump_
+* [Creating new Sage and Version Bump PRs](https://github.com/Kajabi/UXD-Handbook/blob/main/practice/sage-prs.md)
 
 ## Table of Contents
 1. [Automatic: Last call for Bump PR's](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#1-automatic-last-call-for-bump-prs)
