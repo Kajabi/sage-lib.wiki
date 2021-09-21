@@ -77,10 +77,10 @@ If any patches are needed to `sage-lib` after the `develop` branch PR is merged,
 4. Update the `kajabi-products` Version Bump PR with the latest version numbers by following the steps starting in [Step 5](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process/_edit#5-update-kajabi-products), number 2
 5. Rebase `develop` against `main` following [steps in #3](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process#3-ensure-main-and-develop-branches-are-up-to-date)
 
-### Merge Version Bump PR
+### Patches to the `kajabi-products` Version Bump PR
 Issues may be uncovered while QE is testing the `kajabi-products` version bump. This is perfectly normal; the app has many moving parts. The next steps will be to determine the importance, size, and scale of the issue. Refer to the [decision tree](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree) and determine whether a patch or revert is needed to continue.
 
-## 7. Merge `kajabi-products` Version Bump PR
+## 7. Merge Version Bump PR
 
 1. Merge the PR
 2. Notify the `#dev` and `#ux-quality` channels that the version bump is complete
