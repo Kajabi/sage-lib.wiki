@@ -1,6 +1,6 @@
 Our Sage repository is built to be integrated as a part of the `kajabi-products` repository as a gem and internal NPM packages, so keeping Sage's version up to date is important to ensure the latest safe versions of each can be installed for use. 
 
-NOTE: Our current practice around feature PRs and bumping Sage versions are [documented in detail here](https://github.com/Kajabi/sage-lib/wiki/Version-Bump-Process)
+NOTE: Our current practice around feature PRs and bumping Sage versions are [documented in detail here](https://github.com/Kajabi/UXD-Handbook/blob/main/practice/git/version-bump.md)
 
 ## Deploying and Updating Sage Package Versions
 
