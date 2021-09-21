@@ -1,5 +1,4 @@
 **Welcome**
-* [Introduction](https://github.com/Kajabi/sage-lib/wiki)
 * [Community of Practice](https://github.com/Kajabi/sage-lib/wiki/Community-of-Practice)
 * [Contributing](https://github.com/Kajabi/sage-lib/wiki/Contributing)
 * [CI and Deployment](https://github.com/Kajabi/sage-lib/wiki/CI-Deployment)
