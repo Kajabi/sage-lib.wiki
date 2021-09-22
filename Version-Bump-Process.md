@@ -29,6 +29,7 @@ Every Tuesday and Friday, in the Slack `#ux-dev` channel, two messages will auto
 ⚠️ **Before merging**, ensure the `develop` and `main` branches in `sage-lib` are up-to-date. Run the following steps:
 
 1. `yarn branches:update`
+    -  _Note: if you don't want to alter your stashed work, run the following steps manually, skipping the `git stash` and `git stash pop` commands_
     - FYI: This script runs the following commands automatically:
         - `git checkout main`
         - `git pull`
