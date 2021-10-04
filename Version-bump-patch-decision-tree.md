@@ -1,3 +1,5 @@
+_This page is deprecated in favor of the [UXD Handbook](https://github.com/Kajabi/UXD-Handbook/blob/main/practice/git/decision-tree.md)._
+
 ## Factors influencing a version bump 
 
 For issues that are uncovered during the QE phase of the version bump, the next course of action can vary depending on the nature, size and scale of the issue. These issues generally fall into two categories:

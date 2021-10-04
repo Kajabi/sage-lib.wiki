@@ -1,3 +1,5 @@
+_This page is deprecated in favor of the [UXD Handbook](https://github.com/Kajabi/UXD-Handbook/blob/main/code/accessibility.md)._
+
 ## Our accessibility goals
 
 *This document is a guide and starting point for resources in creating accessible applications. In no way is it a final and complete document, but instead, a living document that will surely improve over time.*

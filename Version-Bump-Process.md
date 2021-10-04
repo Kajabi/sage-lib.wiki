@@ -1,3 +1,5 @@
+_This page is deprecated in favor of the [UXD Handbook](https://github.com/Kajabi/UXD-Handbook/blob/main/practice/git/version-bump.md)._
+
 # Version Bump Process
 
 The following steps outline the process in which to update `kajabi-products` with any changes from this repo, `sage-lib`.

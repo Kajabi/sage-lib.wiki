@@ -1,3 +1,5 @@
+_This page is deprecated in favor of the [UXD Handbook](https://github.com/Kajabi/UXD-Handbook/blob/main/practice/git/revert-process.md)._
+
 Reverts do need to happen occasionally, and no blame or guilt should result from revert to a merge. We learn as a team and move on.
 
 [Read the guidelines on version bump delays](https://github.com/Kajabi/sage-lib/wiki/Version-bump-patch-decision-tree#version-bump-delays) before proceeding.

@@ -1,3 +1,5 @@
+_This page is deprecated in favor of the [UXD Handbook](https://github.com/Kajabi/UXD-Handbook/blob/main/code/binding-attributes.md)._
+
 In order to maintain separation of concerns in our views between JS, CSS, and our test suite, we use separate selector conventions.
 
 This allows our HTML to be readable without the need to reference other dependent files to understand how they're interconnected. Additionally it allows us to change layout and appearance within HTML without needing to update tests or JS bindings, keeping our diffs small.
