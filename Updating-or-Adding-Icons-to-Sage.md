@@ -9,7 +9,7 @@
 
 ## Rails
 5. Add these same new icon aliases in `./docs/lib/sage_rails/app/sage_components/sage_tokens.rb`. 
-6. Confirm that all icons and any new or revised ones appear in the [docs site under Design > Icons](http://localhost:4000/pages/design/icon).
+6. Confirm that all icons and any new or revised ones appear in the [docs site under Design > Icons](http://localhost:4000/pages/foundations/icon).
 
 ## React
 7. Add these also in `./packages/sage-react/lib/configs/tokens/icons.js`.
