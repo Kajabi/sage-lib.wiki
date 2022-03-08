@@ -4,7 +4,7 @@
   
     * Design will create a zip file including all new versions of the `Sage.eot`, `Sage.svg`, `Sage.ttf`, and `Sage.woff` files.
 
-2. The new font files will need to be sent to the **Sage Experience** team to be uploaded to our CDN.
+2. The new font files will need to be sent to the **Sage Experience** team (`#sage-experience`) to be uploaded to our CDN. 
 
 ## Creating New/Updated Unicode List
 A new unicode list will need to be created and added to `packages/sage-assets/lib/stylesheets/tokens/_icon.scss`.
