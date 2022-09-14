@@ -1,16 +1,19 @@
 ## Font Files
 
-1. Work with Design to obtain an updated set of font files.
+1. Partner with Design to obtain an updated set of font files.
   
     * Design will create a zip file including all new versions of the `Sage.eot`, `Sage.svg`, `Sage.ttf`, and `Sage.woff` files.
 
-2. Send the new font files to the Sage team in [#sage-support](https://kajabi.slack.com/archives/C01A424HY8Y). These files will be uploaded to the CDN. 
+2. Send the new font files to the Sage team in [#sage-support](https://kajabi.slack.com/archives/C01A424HY8Y).
 
-## Creating New/Updated Unicode List
-A new unicode list will need to be created and added to `packages/sage-assets/lib/stylesheets/tokens/_icon.scss`.
-The new list can be created by performing the following steps:
+    * These files must be uploaded to the CDN for any icon changes to take effect. 
 
-1. Open `style.css` file contained in the `.zip` file that was delivered by design.
+## Updating the Unicode List
+The Unicode list provides a map for our design system to navigate the font files, providing unique names for each [glyph](https://fonts.google.com/knowledge/glossary/glyph) in the font. When adding or modifying icons, we must also revise the Unicode list for the system to recognize and display the updated entries.
+
+Our recommended method to update the Unicode list is by reformatting the `style.css` entries included in the zip file provided by Design. The steps below walk through this process:
+
+1. Open `style.css` file contained in the `.zip` file.
 
     |  Screenshot  |
     |--------|
@@ -77,13 +80,13 @@ The new list can be created by performing the following steps:
 
 
 
-6. Remove the calendly items from the list
+6. Remove any Calendly items from the list
  
    |  Screenshot  |
    |--------|
    |![Screen Shot 2022-03-03 at 1 47 34 PM](https://user-images.githubusercontent.com/1175111/156665790-45a091aa-268b-48f4-a095-155838883357.png)|
 
-7. Add a `null` entry for an "empty" icon
+7. **IMPORTANT** Add a `null` entry for an "empty" icon
 ```
 "null": "",
 ```
@@ -96,23 +99,24 @@ The new list can be created by performing the following steps:
 
 
 ## Update CDN Variable:
-When a new icon set is generated the new font files will be uploaded to a new directory on the CDN. The `$-icon-font-cdn-version` variable should be updated to match this new directory.
+When generating a new icon set, the updated font files must be uploaded to a new directory on the CDN. The `$-icon-font-cdn-version` variable should be updated to match this new directory.
 
-1. Confirm new directory has been created on CDN with the Sage Experience team.
-2. Open `packages/sage-assets/lib/stylesheets/components/_icon.scss`
-3. Update `$-icon-font-cdn-version` to match new CDN directory.
+1. Confirm the new directory has been created on the CDN. [Check with the team](https://kajabi.slack.com/archives/C01A424HY8Y) if you are unable to access the CDN.
+2. Open `packages/sage-assets/lib/stylesheets/components/_icon.scss`.
+3. Update `$-icon-font-cdn-version` to match the new CDN directory.
 
-**NOTE**: Once the new files are in place and the CDN version is updated check the dev tools network panel to verify the fonts are being loaded from the new directory.
+**NOTE**: Once the new files are in place and the CDN version is updated, check the dev tools network panel to verify the fonts are being loaded from the new directory.
 
 |  Network Panel  |
 |--------|
 |![Screen Shot 2022-03-03 at 3 15 21 PM](https://user-images.githubusercontent.com/1175111/156669086-17e54267-ea69-461b-94c4-22d88005d8a7.png)|
 
-## Rails
+## Update Sage Tokens:
+### Rails
 1. Add the new icon aliases in `./docs/lib/sage_rails/app/sage_components/sage_tokens.rb`.
 2. Confirm that all icons and any new or revised ones appear in the [docs site under Foundations > Icons](http://localhost:4000/pages/foundations/icon).
 
-## React
+### React
 1. Add the new icon aliases in `./packages/sage-react/lib/configs/tokens/icons.js`.
 2. Confirm these changes are reflected in [Storybook under the Icon component](http://localhost:4100/?path=/story/sage-icon--default) by changing the `icon` prop to new or revised settings.
 
