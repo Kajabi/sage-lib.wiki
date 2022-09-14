@@ -1,10 +1,10 @@
 ## Font Files
 
-1. Work with Design to obtain an updated set of font files
+1. Work with Design to obtain an updated set of font files.
   
     * Design will create a zip file including all new versions of the `Sage.eot`, `Sage.svg`, `Sage.ttf`, and `Sage.woff` files.
 
-2. The new font files will need to be sent to the **Sage Experience** team (`#sage-experience`) to be uploaded to our CDN. 
+2. Send the new font files to the Sage team (`#sage-support`) to be uploaded to our CDN. 
 
 ## Creating New/Updated Unicode List
 A new unicode list will need to be created and added to `packages/sage-assets/lib/stylesheets/tokens/_icon.scss`.
@@ -83,7 +83,12 @@ The new list can be created by performing the following steps:
    |--------|
    |![Screen Shot 2022-03-03 at 1 47 34 PM](https://user-images.githubusercontent.com/1175111/156665790-45a091aa-268b-48f4-a095-155838883357.png)|
 
-7. You should now have the new list and can copy/paste it into `packages/sage-assets/lib/stylesheets/tokens/_icon.scss`.
+7. Add a `null` entry for an "empty" icon
+```
+"null": "",
+```
+
+8. You should now have the new list and can copy/paste it into `packages/sage-assets/lib/stylesheets/tokens/_icon.scss`.
 
    |  Screenshot  |
    |--------|
