@@ -1,4 +1,4 @@
-## Font Files
+## Gather Font Files
 
 1. Partner with Design to obtain an updated set of font files.
   
@@ -8,8 +8,8 @@
 
     * These files must be uploaded to the CDN for any icon changes to take effect. 
 
-## Updating the Unicode List
-The Unicode list provides a map for our design system to navigate the font files, providing unique names for each [glyph](https://fonts.google.com/knowledge/glossary/glyph) in the font. When adding or modifying icons, we must also revise the Unicode list for the system to recognize and display the updated entries.
+## Update the Unicode List
+The Unicode list acts as a map for our design system to navigate the font files, providing unique names for each [glyph](https://fonts.google.com/knowledge/glossary/glyph) in the font. When adding or modifying icons, we must also revise the Unicode list for the system to recognize and display the updated entries.
 
 Our recommended method to update the Unicode list is by reformatting the `style.css` entries included in the zip file provided by Design. The steps below walk through this process:
 
@@ -113,11 +113,9 @@ When generating a new icon set, the updated font files must be uploaded to a new
 
 ## Update Sage Tokens:
 ### Rails
-1. Add the new icon aliases in `./docs/lib/sage_rails/app/sage_components/sage_tokens.rb`.
-2. Confirm that all icons and any new or revised ones appear in the [docs site under Foundations > Icons](http://localhost:4000/pages/foundations/icon).
+1. Add the new icon aliases to `./docs/lib/sage_rails/app/sage_tokens.rb` in the `ICONS` array.
+2. Confirm that all icons, whether new or revised, appear in the [docs site under Foundations > Icons](http://localhost:4000/pages/foundations/icon).
 
 ### React
-1. Add the new icon aliases in `./packages/sage-react/lib/configs/tokens/icons.js`.
-2. Confirm these changes are reflected in [Storybook under the Icon component](http://localhost:4100/?path=/story/sage-icon--default) by changing the `icon` prop to new or revised settings.
-
-
+1. Add the new icon aliases to `./packages/sage-react/lib/configs/tokens/icons.js` in the `TOKENS_ICONS` object.
+2. Verify changes are reflected in Storybook using the [Icon component](http://localhost:4100/?path=/story/sage-icon--default) to change the `icon` prop to new or revised settings.
