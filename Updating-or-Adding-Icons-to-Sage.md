@@ -7,6 +7,7 @@
 2. Send the new font files to the Sage team in [#sage-support](https://kajabi.slack.com/archives/C01A424HY8Y).
 
     * These files must be uploaded to the CDN for any icon changes to take effect. 
+    * Note that the font names are **case sensitive**. The expected format is initial caps (`Sage.woff`)
 
 ## Update the Unicode List
 The Unicode list acts as a map for our design system to navigate the font files, providing unique names for each [glyph](https://fonts.google.com/knowledge/glossary/glyph) in the font. When adding or modifying icons, we must also revise the Unicode list for the system to recognize and display the updated entries.
