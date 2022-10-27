@@ -100,11 +100,11 @@ Our recommended method to update the Unicode list is by reformatting the `style.
 
 
 ## Update CDN Variable:
-When generating a new icon set, the updated font files must be uploaded to a new directory on the CDN. The `$-icon-font-cdn-version` variable should be updated to match this new directory.
+When generating a new icon set, the updated font files must be uploaded to a new directory on the CDN. Once complete, the `$-icon-font-cdn-version` variable should be updated to match the new directory's name.
 
-1. Confirm the new directory has been created on the CDN. [Check with the team](https://kajabi.slack.com/archives/C01A424HY8Y) if you are unable to access the CDN.
+1. Confirm the new directory has been created on the CDN. [Check with the #sage-support team](https://kajabi.slack.com/archives/C01A424HY8Y) if you are unable to access the CDN.
 2. Open `packages/sage-assets/lib/stylesheets/components/_icon.scss`.
-3. Update `$-icon-font-cdn-version` to match the new CDN directory.
+3. Update `$-icon-font-cdn-version` to match the new CDN directory name.
 
 **NOTE**: Once the new files are in place and the CDN version is updated, check the dev tools network panel to verify the fonts are being loaded from the new directory.
 
