@@ -1,4 +1,4 @@
-_This page is deprecated in favor of the [UXD Handbook](https://github.com/Kajabi/UXD-Handbook/blob/main/practice/browsers.md)._
+_This page is deprecated in favor of the [UXD Handbook](https://radiator.staging.kajabi.farm/docs/default/component/uxd-handbook/practice/browsers/)._
 
 ### The Goal
 
