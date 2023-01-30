@@ -80,19 +80,12 @@ Our recommended method to update the Unicode list is by reformatting the `style.
     |![Screen Shot 2022-03-03 at 1 46 55 PM](https://user-images.githubusercontent.com/1175111/156662633-edf13695-98a1-457b-b2fe-4da472ffe486.png)|
 
 
-
-6. Remove any Calendly items from the list
- 
-   |  Screenshot  |
-   |--------|
-   |![Screen Shot 2022-03-03 at 1 47 34 PM](https://user-images.githubusercontent.com/1175111/156665790-45a091aa-268b-48f4-a095-155838883357.png)|
-
-7. **IMPORTANT** Add a `null` entry for an "empty" icon
+6. **IMPORTANT** Add a `null` entry for an "empty" icon
 ```
 "null": "",
 ```
 
-8. You should now have the new list and can copy/paste it into `packages/sage-assets/lib/stylesheets/tokens/_icon.scss`.
+7. You should now have the new list and can copy/paste it into `packages/sage-assets/lib/stylesheets/tokens/_icon.scss`.
 
    |  Screenshot  |
    |--------|
