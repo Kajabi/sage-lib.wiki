@@ -1,1 +1,1 @@
-For any questions or concerns please post in Kajabi's [#sage-support](https://kajabi.slack.com/archives/C01A424HY8Y) Slack channel.
+Thanks for using Sage!
